@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Tiantan__d048",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 29646,
+ "n_rows": 1008,
+ "n_steps": 17582,
+ "nonfinite_rows": 0,
+ "scored_hours": 11808,
+ "seconds": 9.367190699995263,
+ "sha256": "7fbd5e12dbe1269005d217179d84e54bc59f95100b8c6a76a08b230bfbfe9832",
+ "static": {
+  "k_i": 469.3787632615265,
+  "l0": 17.796501157264036,
+  "q_split": 108.61113416578266,
+  "scale": 50.721302454733404
+ },
+ "violations": 0
+}

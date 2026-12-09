@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Changping__d012",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 29950,
+ "n_rows": 1020,
+ "n_steps": 17589,
+ "nonfinite_rows": 0,
+ "scored_hours": 11536,
+ "seconds": 9.817940900014946,
+ "sha256": "3e25f10122ef603489a8be4e0bff545bcbd4e716dbe4fd4a8c3dc438b948ce17",
+ "static": {
+  "k_i": 465.271042519694,
+  "l0": 17.290728005579947,
+  "q_split": 97.37921666476365,
+  "scale": 27.537588811573958
+ },
+ "violations": 0
+}

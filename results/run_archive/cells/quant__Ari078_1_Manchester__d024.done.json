@@ -1,0 +1,31 @@
+{
+ "cell": "quant__Ari078_1_Manchester__d024",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 12884,
+ "n_rows": 384,
+ "n_steps": 7723,
+ "nonfinite_rows": 0,
+ "scored_hours": 5136,
+ "seconds": 4.790231999999378,
+ "sha256": "6bf4065fc6ec43279df9b3d7980ae2598dc00ed1ceb2eeca221b1ee8f37d481f",
+ "static": {
+  "k_i": 30.21063911057295,
+  "l0": 5.504983598856222,
+  "q_split": 14.411240004163332,
+  "scale": 6.447007023817478
+ },
+ "violations": 0
+}

@@ -1,0 +1,3879 @@
+{
+ "_selection": {
+  "slot2": "quant",
+  "airheritage_eligible_nodes": 0
+ },
+ "beijing": {
+  "rule": "A4 rule: eligible iff fit_scoreable_hours >= 2000 AND scoreable_test_hours[d] >= 2000 for every grid delay; split at 40/60 % of the node's valid-target hours; counts from timestamps / missing values / provider flags only; M1 inputs: PM2.5 at o..o-23 + TEMP, PRES, DEWP, RAIN, WSPM at o = t-h (29); target PM2.5",
+  "nodes": [
+   {
+    "id": "Aotizhongxin",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13655,
+    "test_hours_valid": 13656,
+    "fit_scoreable_hours": 12770,
+    "scoreable_test_hours": {
+     "1": 11741,
+     "2": 11714,
+     "3": 11704,
+     "6": 11691,
+     "12": 11663,
+     "24": 11622,
+     "48": 11556
+    },
+    "eligible": true
+   },
+   {
+    "id": "Changping",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13716,
+    "test_hours_valid": 13716,
+    "fit_scoreable_hours": 12714,
+    "scoreable_test_hours": {
+     "1": 11614,
+     "2": 11588,
+     "3": 11577,
+     "6": 11557,
+     "12": 11536,
+     "24": 11509,
+     "48": 11484
+    },
+    "eligible": true
+   },
+   {
+    "id": "Dingling",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13714,
+    "test_hours_valid": 13714,
+    "fit_scoreable_hours": 12528,
+    "scoreable_test_hours": {
+     "1": 11465,
+     "2": 11429,
+     "3": 11412,
+     "6": 11382,
+     "12": 11364,
+     "24": 11357,
+     "48": 11293
+    },
+    "eligible": true
+   },
+   {
+    "id": "Dongsi",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13725,
+    "test_hours_valid": 13726,
+    "fit_scoreable_hours": 12746,
+    "scoreable_test_hours": {
+     "1": 11526,
+     "2": 11488,
+     "3": 11473,
+     "6": 11442,
+     "12": 11391,
+     "24": 11330,
+     "48": 11281
+    },
+    "eligible": true
+   },
+   {
+    "id": "Guanyuan",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13779,
+    "test_hours_valid": 13780,
+    "fit_scoreable_hours": 12425,
+    "scoreable_test_hours": {
+     "1": 12005,
+     "2": 11976,
+     "3": 11962,
+     "6": 11945,
+     "12": 11921,
+     "24": 11905,
+     "48": 11876
+    },
+    "eligible": true
+   },
+   {
+    "id": "Gucheng",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13767,
+    "test_hours_valid": 13768,
+    "fit_scoreable_hours": 12422,
+    "scoreable_test_hours": {
+     "1": 11628,
+     "2": 11592,
+     "3": 11576,
+     "6": 11556,
+     "12": 11538,
+     "24": 11553,
+     "48": 11507
+    },
+    "eligible": true
+   },
+   {
+    "id": "Huairou",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13644,
+    "test_hours_valid": 13645,
+    "fit_scoreable_hours": 12080,
+    "scoreable_test_hours": {
+     "1": 11362,
+     "2": 11335,
+     "3": 11323,
+     "6": 11304,
+     "12": 11281,
+     "24": 11250,
+     "48": 11260
+    },
+    "eligible": true
+   },
+   {
+    "id": "Nongzhanguan",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13774,
+    "test_hours_valid": 13775,
+    "fit_scoreable_hours": 12546,
+    "scoreable_test_hours": {
+     "1": 11782,
+     "2": 11751,
+     "3": 11739,
+     "6": 11727,
+     "12": 11704,
+     "24": 11682,
+     "48": 11661
+    },
+    "eligible": true
+   },
+   {
+    "id": "Shunyi",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13660,
+    "test_hours_valid": 13661,
+    "fit_scoreable_hours": 12345,
+    "scoreable_test_hours": {
+     "1": 10729,
+     "2": 10697,
+     "3": 10682,
+     "6": 10654,
+     "12": 10608,
+     "24": 10549,
+     "48": 10547
+    },
+    "eligible": true
+   },
+   {
+    "id": "Tiantan",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13754,
+    "test_hours_valid": 13755,
+    "fit_scoreable_hours": 12528,
+    "scoreable_test_hours": {
+     "1": 11910,
+     "2": 11883,
+     "3": 11863,
+     "6": 11845,
+     "12": 11830,
+     "24": 11822,
+     "48": 11808
+    },
+    "eligible": true
+   },
+   {
+    "id": "Wanliu",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13872,
+    "test_hours_valid": 13873,
+    "fit_scoreable_hours": 12937,
+    "scoreable_test_hours": {
+     "1": 12091,
+     "2": 12066,
+     "3": 12054,
+     "6": 12032,
+     "12": 12011,
+     "24": 12001,
+     "48": 11985
+    },
+    "eligible": true
+   },
+   {
+    "id": "Wanshouxigong",
+    "cluster": "Beijing",
+    "fit_hours_valid": 13747,
+    "test_hours_valid": 13748,
+    "fit_scoreable_hours": 12712,
+    "scoreable_test_hours": {
+     "1": 11565,
+     "2": 11537,
+     "3": 11526,
+     "6": 11491,
+     "12": 11435,
+     "24": 11387,
+     "48": 11384
+    },
+    "eligible": true
+   }
+  ]
+ },
+ "senseurcity": {
+  "rule": "A4 rule: eligible iff fit_scoreable_hours >= 2000 AND scoreable_test_hours[d] >= 2000 for every grid delay; split at 40/60 % of the node's valid-target hours; counts from timestamps / missing values / provider flags only; target Ref.NO2; M2 inputs: NO2_B43F_P1, SHT31TE (temperature), SHT31HE (relative humidity); a minute is valid iff value present AND its *_flag is empty (any provider flag, e.g. W/OutliersMin, = invalid); hourly = 45-of-60 valid distinct minutes per channel and for Ref.NO2",
+  "nodes": [
+   {
+    "id": "Antwerp_402723",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1183,
+    "test_hours_valid": 1184,
+    "fit_scoreable_hours": 1179,
+    "scoreable_test_hours": {
+     "1": 1184,
+     "3": 1184,
+     "6": 1184,
+     "12": 1184,
+     "24": 1184,
+     "72": 1184,
+     "168": 1184
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_402B00",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1084,
+    "test_hours_valid": 1085,
+    "fit_scoreable_hours": 1081,
+    "scoreable_test_hours": {
+     "1": 1079,
+     "3": 1079,
+     "6": 1079,
+     "12": 1079,
+     "24": 1079,
+     "72": 1079,
+     "168": 1079
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4043A7",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3470,
+    "test_hours_valid": 3471,
+    "fit_scoreable_hours": 3376,
+    "scoreable_test_hours": {
+     "1": 3462,
+     "3": 3462,
+     "6": 3462,
+     "12": 3462,
+     "24": 3462,
+     "72": 3462,
+     "168": 3462
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4043AE",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3431,
+    "test_hours_valid": 3432,
+    "fit_scoreable_hours": 3414,
+    "scoreable_test_hours": {
+     "1": 3417,
+     "3": 3417,
+     "6": 3417,
+     "12": 3417,
+     "24": 3417,
+     "72": 3417,
+     "168": 3417
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4043B1",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3399,
+    "test_hours_valid": 3400,
+    "fit_scoreable_hours": 3351,
+    "scoreable_test_hours": {
+     "1": 3360,
+     "3": 3360,
+     "6": 3360,
+     "12": 3360,
+     "24": 3360,
+     "72": 3360,
+     "168": 3360
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4047CD",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1188,
+    "test_hours_valid": 1189,
+    "fit_scoreable_hours": 1185,
+    "scoreable_test_hours": {
+     "1": 1186,
+     "3": 1186,
+     "6": 1186,
+     "12": 1186,
+     "24": 1186,
+     "72": 1186,
+     "168": 1186
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4047D7",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3410,
+    "test_hours_valid": 3411,
+    "fit_scoreable_hours": 3377,
+    "scoreable_test_hours": {
+     "1": 3393,
+     "3": 3393,
+     "6": 3393,
+     "12": 3393,
+     "24": 3393,
+     "72": 3393,
+     "168": 3393
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4047DD",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1155,
+    "test_hours_valid": 1156,
+    "fit_scoreable_hours": 1151,
+    "scoreable_test_hours": {
+     "1": 1156,
+     "3": 1156,
+     "6": 1156,
+     "12": 1156,
+     "24": 1156,
+     "72": 1156,
+     "168": 1156
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4047E0",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1084,
+    "test_hours_valid": 1084,
+    "fit_scoreable_hours": 1066,
+    "scoreable_test_hours": {
+     "1": 1068,
+     "3": 1068,
+     "6": 1068,
+     "12": 1068,
+     "24": 1068,
+     "72": 1068,
+     "168": 1068
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4047E7",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1109,
+    "test_hours_valid": 1110,
+    "fit_scoreable_hours": 1105,
+    "scoreable_test_hours": {
+     "1": 1092,
+     "3": 1092,
+     "6": 1092,
+     "12": 1092,
+     "24": 1092,
+     "72": 1092,
+     "168": 1092
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_40499C",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3397,
+    "test_hours_valid": 3398,
+    "fit_scoreable_hours": 3377,
+    "scoreable_test_hours": {
+     "1": 3346,
+     "3": 3346,
+     "6": 3346,
+     "12": 3346,
+     "24": 3346,
+     "72": 3346,
+     "168": 3346
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_40499F",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3429,
+    "test_hours_valid": 3430,
+    "fit_scoreable_hours": 2886,
+    "scoreable_test_hours": {
+     "1": 3426,
+     "3": 3426,
+     "6": 3426,
+     "12": 3426,
+     "24": 3426,
+     "72": 3426,
+     "168": 3426
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4049A6",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3459,
+    "test_hours_valid": 3460,
+    "fit_scoreable_hours": 3393,
+    "scoreable_test_hours": {
+     "1": 3454,
+     "3": 3454,
+     "6": 3454,
+     "12": 3454,
+     "24": 3454,
+     "72": 3454,
+     "168": 3454
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_40623F",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1125,
+    "test_hours_valid": 1126,
+    "fit_scoreable_hours": 1122,
+    "scoreable_test_hours": {
+     "1": 1121,
+     "3": 1121,
+     "6": 1121,
+     "12": 1121,
+     "24": 1121,
+     "72": 1121,
+     "168": 1121
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_406246",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1086,
+    "test_hours_valid": 1086,
+    "fit_scoreable_hours": 1082,
+    "scoreable_test_hours": {
+     "1": 1086,
+     "3": 1086,
+     "6": 1086,
+     "12": 1086,
+     "24": 1086,
+     "72": 1086,
+     "168": 1086
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_406249",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1100,
+    "test_hours_valid": 1101,
+    "fit_scoreable_hours": 1081,
+    "scoreable_test_hours": {
+     "1": 1085,
+     "3": 1085,
+     "6": 1085,
+     "12": 1085,
+     "24": 1085,
+     "72": 1085,
+     "168": 1085
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_40641B",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1599,
+    "test_hours_valid": 1600,
+    "fit_scoreable_hours": 1494,
+    "scoreable_test_hours": {
+     "1": 1596,
+     "3": 1596,
+     "6": 1596,
+     "12": 1596,
+     "24": 1596,
+     "72": 1596,
+     "168": 1596
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_406424",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1102,
+    "test_hours_valid": 1103,
+    "fit_scoreable_hours": 1098,
+    "scoreable_test_hours": {
+     "1": 1102,
+     "3": 1102,
+     "6": 1102,
+     "12": 1102,
+     "24": 1102,
+     "72": 1102,
+     "168": 1102
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_40642B",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3446,
+    "test_hours_valid": 3447,
+    "fit_scoreable_hours": 3341,
+    "scoreable_test_hours": {
+     "1": 3424,
+     "3": 3424,
+     "6": 3424,
+     "12": 3424,
+     "24": 3424,
+     "72": 3424,
+     "168": 3424
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4065D0",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1609,
+    "test_hours_valid": 1610,
+    "fit_scoreable_hours": 1590,
+    "scoreable_test_hours": {
+     "1": 1589,
+     "3": 1589,
+     "6": 1589,
+     "12": 1589,
+     "24": 1589,
+     "72": 1589,
+     "168": 1589
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4065D3",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1082,
+    "test_hours_valid": 1083,
+    "fit_scoreable_hours": 1049,
+    "scoreable_test_hours": {
+     "1": 1079,
+     "3": 1079,
+     "6": 1079,
+     "12": 1079,
+     "24": 1079,
+     "72": 1079,
+     "168": 1079
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4065DA",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3424,
+    "test_hours_valid": 3424,
+    "fit_scoreable_hours": 3421,
+    "scoreable_test_hours": {
+     "1": 3409,
+     "3": 3409,
+     "6": 3409,
+     "12": 3409,
+     "24": 3409,
+     "72": 3409,
+     "168": 3409
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4065DD",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1101,
+    "test_hours_valid": 1102,
+    "fit_scoreable_hours": 1093,
+    "scoreable_test_hours": {
+     "1": 1061,
+     "3": 1061,
+     "6": 1061,
+     "12": 1061,
+     "24": 1061,
+     "72": 1061,
+     "168": 1061
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4065E0",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1264,
+    "test_hours_valid": 1264,
+    "fit_scoreable_hours": 1255,
+    "scoreable_test_hours": {
+     "1": 1264,
+     "3": 1264,
+     "6": 1264,
+     "12": 1264,
+     "24": 1264,
+     "72": 1264,
+     "168": 1264
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4065E3",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1490,
+    "test_hours_valid": 1491,
+    "fit_scoreable_hours": 1459,
+    "scoreable_test_hours": {
+     "1": 1482,
+     "3": 1482,
+     "6": 1482,
+     "12": 1482,
+     "24": 1482,
+     "72": 1482,
+     "168": 1482
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4065EA",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3389,
+    "test_hours_valid": 3390,
+    "fit_scoreable_hours": 3376,
+    "scoreable_test_hours": {
+     "1": 3381,
+     "3": 3381,
+     "6": 3381,
+     "12": 3381,
+     "24": 3381,
+     "72": 3381,
+     "168": 3381
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4067B0",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1078,
+    "test_hours_valid": 1078,
+    "fit_scoreable_hours": 1065,
+    "scoreable_test_hours": {
+     "1": 510,
+     "3": 510,
+     "6": 510,
+     "12": 510,
+     "24": 510,
+     "72": 510,
+     "168": 510
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4067B3",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3441,
+    "test_hours_valid": 3442,
+    "fit_scoreable_hours": 3426,
+    "scoreable_test_hours": {
+     "1": 3438,
+     "3": 3438,
+     "6": 3438,
+     "12": 3438,
+     "24": 3438,
+     "72": 3438,
+     "168": 3438
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_4067BA",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1086,
+    "test_hours_valid": 1086,
+    "fit_scoreable_hours": 1082,
+    "scoreable_test_hours": {
+     "1": 1086,
+     "3": 1086,
+     "6": 1086,
+     "12": 1086,
+     "24": 1086,
+     "72": 1086,
+     "168": 1086
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_4067BD",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 3384,
+    "test_hours_valid": 3384,
+    "fit_scoreable_hours": 3355,
+    "scoreable_test_hours": {
+     "1": 3348,
+     "3": 3348,
+     "6": 3348,
+     "12": 3348,
+     "24": 3348,
+     "72": 3348,
+     "168": 3348
+    },
+    "eligible": true
+   },
+   {
+    "id": "Antwerp_408165",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1024,
+    "test_hours_valid": 1025,
+    "fit_scoreable_hours": 977,
+    "scoreable_test_hours": {
+     "1": 1005,
+     "3": 1005,
+     "6": 1005,
+     "12": 1005,
+     "24": 1005,
+     "72": 1005,
+     "168": 1005
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_408168",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1046,
+    "test_hours_valid": 1047,
+    "fit_scoreable_hours": 1037,
+    "scoreable_test_hours": {
+     "1": 1033,
+     "3": 1033,
+     "6": 1033,
+     "12": 1033,
+     "24": 1033,
+     "72": 1033,
+     "168": 1033
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_408175",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1086,
+    "test_hours_valid": 1086,
+    "fit_scoreable_hours": 1071,
+    "scoreable_test_hours": {
+     "1": 1081,
+     "3": 1081,
+     "6": 1081,
+     "12": 1081,
+     "24": 1081,
+     "72": 1081,
+     "168": 1081
+    },
+    "eligible": false
+   },
+   {
+    "id": "Antwerp_408178",
+    "cluster": "Antwerp",
+    "fit_hours_valid": 1103,
+    "test_hours_valid": 1104,
+    "fit_scoreable_hours": 1100,
+    "scoreable_test_hours": {
+     "1": 1092,
+     "3": 1092,
+     "6": 1092,
+     "12": 1092,
+     "24": 1092,
+     "72": 1092,
+     "168": 1092
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_40458D",
+    "cluster": "Oslo",
+    "fit_hours_valid": 3422,
+    "test_hours_valid": 3423,
+    "fit_scoreable_hours": 3402,
+    "scoreable_test_hours": {
+     "1": 3417,
+     "3": 3417,
+     "6": 3417,
+     "12": 3417,
+     "24": 3417,
+     "72": 3417,
+     "168": 3417
+    },
+    "eligible": true
+   },
+   {
+    "id": "Oslo_40642E",
+    "cluster": "Oslo",
+    "fit_hours_valid": 2816,
+    "test_hours_valid": 2816,
+    "fit_scoreable_hours": 2786,
+    "scoreable_test_hours": {
+     "1": 2744,
+     "3": 2744,
+     "6": 2744,
+     "12": 2744,
+     "24": 2744,
+     "72": 2744,
+     "168": 2744
+    },
+    "eligible": true
+   },
+   {
+    "id": "Oslo_4065ED",
+    "cluster": "Oslo",
+    "fit_hours_valid": 3422,
+    "test_hours_valid": 3423,
+    "fit_scoreable_hours": 3414,
+    "scoreable_test_hours": {
+     "1": 3418,
+     "3": 3418,
+     "6": 3418,
+     "12": 3418,
+     "24": 3418,
+     "72": 3418,
+     "168": 3418
+    },
+    "eligible": true
+   },
+   {
+    "id": "Oslo_40816F",
+    "cluster": "Oslo",
+    "fit_hours_valid": 2289,
+    "test_hours_valid": 2290,
+    "fit_scoreable_hours": 2281,
+    "scoreable_test_hours": {
+     "1": 2268,
+     "3": 2268,
+     "6": 2268,
+     "12": 2268,
+     "24": 2268,
+     "72": 2268,
+     "168": 2268
+    },
+    "eligible": true
+   },
+   {
+    "id": "Oslo_40817F",
+    "cluster": "Oslo",
+    "fit_hours_valid": 1606,
+    "test_hours_valid": 1607,
+    "fit_scoreable_hours": 1575,
+    "scoreable_test_hours": {
+     "1": 1606,
+     "3": 1606,
+     "6": 1606,
+     "12": 1606,
+     "24": 1606,
+     "72": 1606,
+     "168": 1606
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_425FB3",
+    "cluster": "Oslo",
+    "fit_hours_valid": 472,
+    "test_hours_valid": 473,
+    "fit_scoreable_hours": 464,
+    "scoreable_test_hours": {
+     "1": 473,
+     "3": 473,
+     "6": 473,
+     "12": 473,
+     "24": 473,
+     "72": 473,
+     "168": 473
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_425FB4",
+    "cluster": "Oslo",
+    "fit_hours_valid": 417,
+    "test_hours_valid": 418,
+    "fit_scoreable_hours": 405,
+    "scoreable_test_hours": {
+     "1": 418,
+     "3": 418,
+     "6": 418,
+     "12": 418,
+     "24": 418,
+     "72": 418,
+     "168": 418
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_426178",
+    "cluster": "Oslo",
+    "fit_hours_valid": 581,
+    "test_hours_valid": 582,
+    "fit_scoreable_hours": 571,
+    "scoreable_test_hours": {
+     "1": 569,
+     "3": 569,
+     "6": 569,
+     "12": 569,
+     "24": 569,
+     "72": 569,
+     "168": 569
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_426179",
+    "cluster": "Oslo",
+    "fit_hours_valid": 485,
+    "test_hours_valid": 486,
+    "fit_scoreable_hours": 479,
+    "scoreable_test_hours": {
+     "1": 486,
+     "3": 486,
+     "6": 486,
+     "12": 486,
+     "24": 486,
+     "72": 486,
+     "168": 486
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_647D5A",
+    "cluster": "Oslo",
+    "fit_hours_valid": 540,
+    "test_hours_valid": 541,
+    "fit_scoreable_hours": 530,
+    "scoreable_test_hours": {
+     "1": 527,
+     "3": 527,
+     "6": 527,
+     "12": 527,
+     "24": 527,
+     "72": 527,
+     "168": 527
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_648B91",
+    "cluster": "Oslo",
+    "fit_hours_valid": 599,
+    "test_hours_valid": 600,
+    "fit_scoreable_hours": 589,
+    "scoreable_test_hours": {
+     "1": 600,
+     "3": 600,
+     "6": 600,
+     "12": 600,
+     "24": 600,
+     "72": 600,
+     "168": 600
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_649312",
+    "cluster": "Oslo",
+    "fit_hours_valid": 776,
+    "test_hours_valid": 776,
+    "fit_scoreable_hours": 752,
+    "scoreable_test_hours": {
+     "1": 607,
+     "3": 607,
+     "6": 607,
+     "12": 607,
+     "24": 607,
+     "72": 607,
+     "168": 607
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_649526",
+    "cluster": "Oslo",
+    "fit_hours_valid": 610,
+    "test_hours_valid": 610,
+    "fit_scoreable_hours": 592,
+    "scoreable_test_hours": {
+     "1": 610,
+     "3": 610,
+     "6": 610,
+     "12": 610,
+     "24": 610,
+     "72": 610,
+     "168": 610
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64A291",
+    "cluster": "Oslo",
+    "fit_hours_valid": 581,
+    "test_hours_valid": 582,
+    "fit_scoreable_hours": 571,
+    "scoreable_test_hours": {
+     "1": 582,
+     "3": 582,
+     "6": 582,
+     "12": 582,
+     "24": 582,
+     "72": 582,
+     "168": 582
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64A292",
+    "cluster": "Oslo",
+    "fit_hours_valid": 418,
+    "test_hours_valid": 418,
+    "fit_scoreable_hours": 357,
+    "scoreable_test_hours": {
+     "1": 414,
+     "3": 414,
+     "6": 414,
+     "12": 414,
+     "24": 414,
+     "72": 414,
+     "168": 414
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64B082",
+    "cluster": "Oslo",
+    "fit_hours_valid": 275,
+    "test_hours_valid": 276,
+    "fit_scoreable_hours": 255,
+    "scoreable_test_hours": {
+     "1": 274,
+     "3": 274,
+     "6": 274,
+     "12": 274,
+     "24": 274,
+     "72": 274,
+     "168": 274
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64CB6D",
+    "cluster": "Oslo",
+    "fit_hours_valid": 1770,
+    "test_hours_valid": 1771,
+    "fit_scoreable_hours": 1754,
+    "scoreable_test_hours": {
+     "1": 1767,
+     "3": 1767,
+     "6": 1767,
+     "12": 1767,
+     "24": 1767,
+     "72": 1767,
+     "168": 1767
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64CB70",
+    "cluster": "Oslo",
+    "fit_hours_valid": 544,
+    "test_hours_valid": 545,
+    "fit_scoreable_hours": 528,
+    "scoreable_test_hours": {
+     "1": 544,
+     "3": 544,
+     "6": 544,
+     "12": 544,
+     "24": 544,
+     "72": 544,
+     "168": 544
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64CB78",
+    "cluster": "Oslo",
+    "fit_hours_valid": 581,
+    "test_hours_valid": 582,
+    "fit_scoreable_hours": 571,
+    "scoreable_test_hours": {
+     "1": 582,
+     "3": 582,
+     "6": 582,
+     "12": 582,
+     "24": 582,
+     "72": 582,
+     "168": 582
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64E9C5",
+    "cluster": "Oslo",
+    "fit_hours_valid": 1636,
+    "test_hours_valid": 1636,
+    "fit_scoreable_hours": 1620,
+    "scoreable_test_hours": {
+     "1": 1633,
+     "3": 1633,
+     "6": 1633,
+     "12": 1633,
+     "24": 1633,
+     "72": 1633,
+     "168": 1633
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64FD0A",
+    "cluster": "Oslo",
+    "fit_hours_valid": 465,
+    "test_hours_valid": 466,
+    "fit_scoreable_hours": 449,
+    "scoreable_test_hours": {
+     "1": 465,
+     "3": 465,
+     "6": 465,
+     "12": 465,
+     "24": 465,
+     "72": 465,
+     "168": 465
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_64FD11",
+    "cluster": "Oslo",
+    "fit_hours_valid": 824,
+    "test_hours_valid": 825,
+    "fit_scoreable_hours": 818,
+    "scoreable_test_hours": {
+     "1": 791,
+     "3": 791,
+     "6": 791,
+     "12": 791,
+     "24": 791,
+     "72": 791,
+     "168": 791
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_65063E",
+    "cluster": "Oslo",
+    "fit_hours_valid": 1636,
+    "test_hours_valid": 1637,
+    "fit_scoreable_hours": 1620,
+    "scoreable_test_hours": {
+     "1": 1567,
+     "3": 1567,
+     "6": 1567,
+     "12": 1567,
+     "24": 1567,
+     "72": 1567,
+     "168": 1567
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_6517DD",
+    "cluster": "Oslo",
+    "fit_hours_valid": 760,
+    "test_hours_valid": 761,
+    "fit_scoreable_hours": 748,
+    "scoreable_test_hours": {
+     "1": 757,
+     "3": 757,
+     "6": 757,
+     "12": 757,
+     "24": 757,
+     "72": 757,
+     "168": 757
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_651EF5",
+    "cluster": "Oslo",
+    "fit_hours_valid": 650,
+    "test_hours_valid": 650,
+    "fit_scoreable_hours": 612,
+    "scoreable_test_hours": {
+     "1": 605,
+     "3": 605,
+     "6": 605,
+     "12": 605,
+     "24": 605,
+     "72": 605,
+     "168": 605
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_651EFC",
+    "cluster": "Oslo",
+    "fit_hours_valid": 735,
+    "test_hours_valid": 736,
+    "fit_scoreable_hours": 722,
+    "scoreable_test_hours": {
+     "1": 732,
+     "3": 732,
+     "6": 732,
+     "12": 732,
+     "24": 732,
+     "72": 732,
+     "168": 732
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_652A32",
+    "cluster": "Oslo",
+    "fit_hours_valid": 1062,
+    "test_hours_valid": 1063,
+    "fit_scoreable_hours": 1002,
+    "scoreable_test_hours": {
+     "1": 1026,
+     "3": 1026,
+     "6": 1026,
+     "12": 1026,
+     "24": 1026,
+     "72": 1026,
+     "168": 1026
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_652D3A",
+    "cluster": "Oslo",
+    "fit_hours_valid": 715,
+    "test_hours_valid": 716,
+    "fit_scoreable_hours": 705,
+    "scoreable_test_hours": {
+     "1": 712,
+     "3": 712,
+     "6": 712,
+     "12": 712,
+     "24": 712,
+     "72": 712,
+     "168": 712
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_652FA4",
+    "cluster": "Oslo",
+    "fit_hours_valid": 599,
+    "test_hours_valid": 600,
+    "fit_scoreable_hours": 583,
+    "scoreable_test_hours": {
+     "1": 559,
+     "3": 559,
+     "6": 559,
+     "12": 559,
+     "24": 559,
+     "72": 559,
+     "168": 559
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_652FAF",
+    "cluster": "Oslo",
+    "fit_hours_valid": 583,
+    "test_hours_valid": 584,
+    "fit_scoreable_hours": 573,
+    "scoreable_test_hours": {
+     "1": 584,
+     "3": 584,
+     "6": 584,
+     "12": 584,
+     "24": 584,
+     "72": 584,
+     "168": 584
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_653257",
+    "cluster": "Oslo",
+    "fit_hours_valid": 507,
+    "test_hours_valid": 508,
+    "fit_scoreable_hours": 499,
+    "scoreable_test_hours": {
+     "1": 488,
+     "3": 488,
+     "6": 488,
+     "12": 488,
+     "24": 488,
+     "72": 488,
+     "168": 488
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_65325E",
+    "cluster": "Oslo",
+    "fit_hours_valid": 400,
+    "test_hours_valid": 401,
+    "fit_scoreable_hours": 398,
+    "scoreable_test_hours": {
+     "1": 397,
+     "3": 397,
+     "6": 397,
+     "12": 397,
+     "24": 397,
+     "72": 397,
+     "168": 397
+    },
+    "eligible": false
+   },
+   {
+    "id": "Oslo_65326C",
+    "cluster": "Oslo",
+    "fit_hours_valid": 594,
+    "test_hours_valid": 595,
+    "fit_scoreable_hours": 582,
+    "scoreable_test_hours": {
+     "1": 595,
+     "3": 595,
+     "6": 595,
+     "12": 595,
+     "24": 595,
+     "72": 595,
+     "168": 595
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_4047D0",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 3605,
+    "test_hours_valid": 3606,
+    "fit_scoreable_hours": 3585,
+    "scoreable_test_hours": {
+     "1": 3543,
+     "3": 3543,
+     "6": 3543,
+     "12": 3543,
+     "24": 3543,
+     "72": 3543,
+     "168": 3543
+    },
+    "eligible": true
+   },
+   {
+    "id": "Zagreb_406414",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 2889,
+    "test_hours_valid": 2890,
+    "fit_scoreable_hours": 2807,
+    "scoreable_test_hours": {
+     "1": 2873,
+     "3": 2873,
+     "6": 2873,
+     "12": 2873,
+     "24": 2873,
+     "72": 2873,
+     "168": 2873
+    },
+    "eligible": true
+   },
+   {
+    "id": "Zagreb_40641E",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 839,
+    "test_hours_valid": 840,
+    "fit_scoreable_hours": 824,
+    "scoreable_test_hours": {
+     "1": 840,
+     "3": 840,
+     "6": 840,
+     "12": 840,
+     "24": 840,
+     "72": 840,
+     "168": 840
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_427906",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 2734,
+    "test_hours_valid": 2735,
+    "fit_scoreable_hours": 2722,
+    "scoreable_test_hours": {
+     "1": 2727,
+     "3": 2727,
+     "6": 2727,
+     "12": 2727,
+     "24": 2727,
+     "72": 2727,
+     "168": 2727
+    },
+    "eligible": true
+   },
+   {
+    "id": "Zagreb_427907",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 2554,
+    "test_hours_valid": 2555,
+    "fit_scoreable_hours": 2545,
+    "scoreable_test_hours": {
+     "1": 2494,
+     "3": 2494,
+     "6": 2494,
+     "12": 2494,
+     "24": 2494,
+     "72": 2494,
+     "168": 2494
+    },
+    "eligible": true
+   },
+   {
+    "id": "Zagreb_428164",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 2847,
+    "test_hours_valid": 2848,
+    "fit_scoreable_hours": 2835,
+    "scoreable_test_hours": {
+     "1": 2848,
+     "3": 2848,
+     "6": 2848,
+     "12": 2848,
+     "24": 2848,
+     "72": 2848,
+     "168": 2848
+    },
+    "eligible": true
+   },
+   {
+    "id": "Zagreb_42816D",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 1633,
+    "test_hours_valid": 1634,
+    "fit_scoreable_hours": 1567,
+    "scoreable_test_hours": {
+     "1": 1634,
+     "3": 1634,
+     "6": 1634,
+     "12": 1634,
+     "24": 1634,
+     "72": 1634,
+     "168": 1634
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_648157",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 2250,
+    "test_hours_valid": 2251,
+    "fit_scoreable_hours": 2246,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_648169",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 916,
+    "test_hours_valid": 917,
+    "fit_scoreable_hours": 912,
+    "scoreable_test_hours": {
+     "1": 915,
+     "3": 915,
+     "6": 915,
+     "12": 915,
+     "24": 915,
+     "72": 915,
+     "168": 915
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_64876B",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 892,
+    "test_hours_valid": 892,
+    "fit_scoreable_hours": 888,
+    "scoreable_test_hours": {
+     "1": 890,
+     "3": 890,
+     "6": 890,
+     "12": 890,
+     "24": 890,
+     "72": 890,
+     "168": 890
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_64876C",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 881,
+    "test_hours_valid": 882,
+    "fit_scoreable_hours": 824,
+    "scoreable_test_hours": {
+     "1": 877,
+     "3": 877,
+     "6": 877,
+     "12": 877,
+     "24": 877,
+     "72": 877,
+     "168": 877
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_649738",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 840,
+    "test_hours_valid": 840,
+    "fit_scoreable_hours": 836,
+    "scoreable_test_hours": {
+     "1": 810,
+     "3": 810,
+     "6": 810,
+     "12": 810,
+     "24": 810,
+     "72": 810,
+     "168": 810
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_64C225",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 2993,
+    "test_hours_valid": 2994,
+    "fit_scoreable_hours": 2984,
+    "scoreable_test_hours": {
+     "1": 2949,
+     "3": 2949,
+     "6": 2949,
+     "12": 2949,
+     "24": 2949,
+     "72": 2949,
+     "168": 2949
+    },
+    "eligible": true
+   },
+   {
+    "id": "Zagreb_64C52B",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 880,
+    "test_hours_valid": 881,
+    "fit_scoreable_hours": 872,
+    "scoreable_test_hours": {
+     "1": 881,
+     "3": 881,
+     "6": 881,
+     "12": 881,
+     "24": 881,
+     "72": 881,
+     "168": 881
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_64E03B",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 334,
+    "test_hours_valid": 334,
+    "fit_scoreable_hours": 334,
+    "scoreable_test_hours": {
+     "1": 334,
+     "3": 334,
+     "6": 334,
+     "12": 334,
+     "24": 334,
+     "72": 334,
+     "168": 334
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_652A38",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 838,
+    "test_hours_valid": 839,
+    "fit_scoreable_hours": 834,
+    "scoreable_test_hours": {
+     "1": 839,
+     "3": 839,
+     "6": 839,
+     "12": 839,
+     "24": 839,
+     "72": 839,
+     "168": 839
+    },
+    "eligible": false
+   },
+   {
+    "id": "Zagreb_652FA1",
+    "cluster": "Zagreb",
+    "fit_hours_valid": 890,
+    "test_hours_valid": 891,
+    "fit_scoreable_hours": 886,
+    "scoreable_test_hours": {
+     "1": 891,
+     "3": 891,
+     "6": 891,
+     "12": 891,
+     "24": 891,
+     "72": 891,
+     "168": 891
+    },
+    "eligible": false
+   }
+  ]
+ },
+ "airheritage": {
+  "rule": "A4 rule: eligible iff fit_scoreable_hours >= 2000 AND scoreable_test_hours[d] >= 2000 for every grid delay; split at 40/60 % of the node's valid-target hours; counts from timestamps / missing values / provider flags only; target PM2.5 (target_rule); M2 inputs: pm2_5_mg_m3, temp_celsius, humRelPercent; reference ARPAC mobile lab LM02 (PM25) restricted to the co-location windows of FixedNodes/Description.txt [('2021-02-11', '2021-03-24'), ('2021-07-10', '2021-09-30'), ('2022-03-03', '2022-04-12')]; hourly = 45-of-60 valid distinct minutes per channel (features_and_scoreability.minute_to_hour)",
+  "nodes": [
+   {
+    "id": "AQ101",
+    "cluster": "Portici",
+    "fit_hours_valid": 1219,
+    "test_hours_valid": 1220,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   },
+   {
+    "id": "AQ102",
+    "cluster": "Portici",
+    "fit_hours_valid": 1219,
+    "test_hours_valid": 1220,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   },
+   {
+    "id": "AQ103",
+    "cluster": "Portici",
+    "fit_hours_valid": 1219,
+    "test_hours_valid": 1220,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   },
+   {
+    "id": "AQ104",
+    "cluster": "Portici",
+    "fit_hours_valid": 1219,
+    "test_hours_valid": 1220,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   },
+   {
+    "id": "AQ105",
+    "cluster": "Portici",
+    "fit_hours_valid": 1219,
+    "test_hours_valid": 1220,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   },
+   {
+    "id": "AQ106",
+    "cluster": "Portici",
+    "fit_hours_valid": 1219,
+    "test_hours_valid": 1220,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   },
+   {
+    "id": "AQ107",
+    "cluster": "Portici",
+    "fit_hours_valid": 1219,
+    "test_hours_valid": 1220,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false
+   }
+  ]
+ },
+ "quant": {
+  "rule": "A4 rule: eligible iff fit_scoreable_hours >= 2000 AND scoreable_test_hours[d] >= 2000 for every grid delay; split at 40/60 % of the node's valid-target hours; counts from timestamps / missing values / provider flags only; target site reference NO2 (QUANT_Reference_hourly.csv, Ratified or Unratified); node = (instrument, sensornumber, location); M2 inputs: NO2 of ONE product k* per node per the investor QUANT column ruling, rule D (commit 1d3bf4c6): R_k from Diez et al. 2024 Tables 11/12 via source (ii) (date_calibration_applied absent from the hourly CSVs), window R_k+168h <= t < R_next (out-of-box: hours with an out-of-box value), k* = most scoreable hours within its window, ties out-of-box < cal1 < cal2, hours outside the window = missing features, time axis = valid target hours inside the window; Temperature and RelHumidity out-of-box; a row is invalid if its measurement is missing or flag == 'Error' (Warning/Info kept); hourly as published",
+  "nodes": [
+   {
+    "id": "AP1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 2283,
+    "test_hours_valid": 2284,
+    "fit_scoreable_hours": 2282,
+    "scoreable_test_hours": {
+     "1": 2284,
+     "3": 2284,
+     "6": 2284,
+     "12": 2284,
+     "24": 2284,
+     "72": 2284,
+     "168": 2284
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2022-03-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, AP: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Feb 2022) Cal2 (Feb-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     457416,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1228,
+     "cal1": 3977,
+     "cal2": 5704
+    }
+   },
+   {
+    "id": "AP2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 2283,
+    "test_hours_valid": 2284,
+    "fit_scoreable_hours": 2281,
+    "scoreable_test_hours": {
+     "1": 2284,
+     "3": 2284,
+     "6": 2284,
+     "12": 2284,
+     "24": 2284,
+     "72": 2284,
+     "168": 2284
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2022-03-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, AP: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Feb 2022) Cal2 (Feb-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     457416,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1208,
+     "cal1": 3980,
+     "cal2": 5704
+    }
+   },
+   {
+    "id": "AP3_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 2283,
+    "test_hours_valid": 2284,
+    "fit_scoreable_hours": 2282,
+    "scoreable_test_hours": {
+     "1": 2284,
+     "3": 2284,
+     "6": 2284,
+     "12": 2284,
+     "24": 2284,
+     "72": 2284,
+     "168": 2284
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2022-03-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, AP: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Feb 2022) Cal2 (Feb-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     457416,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1204,
+     "cal1": 3978,
+     "cal2": 5707
+    }
+   },
+   {
+    "id": "AQM1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1985,
+    "test_hours_valid": 1986,
+    "fit_scoreable_hours": 1985,
+    "scoreable_test_hours": {
+     "1": 1986,
+     "3": 1986,
+     "6": 1986,
+     "12": 1986,
+     "24": 1986,
+     "72": 1986,
+     "168": 1986
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2022-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, AQM: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Mar 2022) Cal2 (Mar-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     458160,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1473,
+     "cal1": 4339,
+     "cal2": 4950
+    }
+   },
+   {
+    "id": "AQM2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1985,
+    "test_hours_valid": 1986,
+    "fit_scoreable_hours": 1985,
+    "scoreable_test_hours": {
+     "1": 1986,
+     "3": 1986,
+     "6": 1986,
+     "12": 1986,
+     "24": 1986,
+     "72": 1986,
+     "168": 1986
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2022-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, AQM: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Mar 2022) Cal2 (Mar-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     458160,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1473,
+     "cal1": 4339,
+     "cal2": 4952
+    }
+   },
+   {
+    "id": "AQM388_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 5477,
+    "test_hours_valid": 5478,
+    "fit_scoreable_hours": 5438,
+    "scoreable_test_hours": {
+     "1": 5425,
+     "3": 5425,
+     "6": 5425,
+     "12": 5425,
+     "24": 5425,
+     "72": 5425,
+     "168": 5425
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQM: OOB (Dec 2019-Jun 2020) Cal1 (Jun 2020-Mar 2021) Cal2 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 3865,
+     "cal1": 6363,
+     "cal2": 13597
+    }
+   },
+   {
+    "id": "AQM389_1_London",
+    "cluster": "London",
+    "fit_hours_valid": 4311,
+    "test_hours_valid": 4312,
+    "fit_scoreable_hours": 4217,
+    "scoreable_test_hours": {
+     "1": 4312,
+     "3": 4312,
+     "6": 4312,
+     "12": 4312,
+     "24": 4312,
+     "72": 4312,
+     "168": 4312
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQM: OOB (Dec 2019-Jun 2020) Cal1 (Jun 2020-Mar 2021) Cal2 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2013,
+     "cal1": 5566,
+     "cal2": 10661
+    }
+   },
+   {
+    "id": "AQM389_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 5477,
+    "test_hours_valid": 5478,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 2775,
+     "3": 2775,
+     "6": 2775,
+     "12": 2775,
+     "24": 2775,
+     "72": 2775,
+     "168": 2775
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQM: OOB (Dec 2019-Jun 2020) Cal1 (Jun 2020-Mar 2021) Cal2 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2026,
+     "cal1": 0,
+     "cal2": 2775
+    }
+   },
+   {
+    "id": "AQM390_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 5477,
+    "test_hours_valid": 5478,
+    "fit_scoreable_hours": 4405,
+    "scoreable_test_hours": {
+     "1": 5426,
+     "3": 5426,
+     "6": 5426,
+     "12": 5426,
+     "24": 5426,
+     "72": 5426,
+     "168": 5426
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQM: OOB (Dec 2019-Jun 2020) Cal1 (Jun 2020-Mar 2021) Cal2 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 4020,
+     "cal1": 6364,
+     "cal2": 12565
+    }
+   },
+   {
+    "id": "AQM391_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 5477,
+    "test_hours_valid": 5478,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 2773,
+     "3": 2773,
+     "6": 2773,
+     "12": 2773,
+     "24": 2773,
+     "72": 2773,
+     "168": 2773
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQM: OOB (Dec 2019-Jun 2020) Cal1 (Jun 2020-Mar 2021) Cal2 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2217,
+     "cal1": 0,
+     "cal2": 2773
+    }
+   },
+   {
+    "id": "AQM391_1_York",
+    "cluster": "York",
+    "fit_hours_valid": 4274,
+    "test_hours_valid": 4275,
+    "fit_scoreable_hours": 4258,
+    "scoreable_test_hours": {
+     "1": 4275,
+     "3": 4275,
+     "6": 4275,
+     "12": 4275,
+     "24": 4275,
+     "72": 4275,
+     "168": 4275
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQM: OOB (Dec 2019-Jun 2020) Cal1 (Jun 2020-Mar 2021) Cal2 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1674,
+     "cal1": 6201,
+     "cal2": 10647
+    }
+   },
+   {
+    "id": "AQM3_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1985,
+    "test_hours_valid": 1986,
+    "fit_scoreable_hours": 1985,
+    "scoreable_test_hours": {
+     "1": 1984,
+     "3": 1984,
+     "6": 1984,
+     "12": 1984,
+     "24": 1984,
+     "72": 1984,
+     "168": 1984
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2022-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, AQM: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Mar 2022) Cal2 (Mar-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     458160,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1473,
+     "cal1": 4339,
+     "cal2": 4946
+    }
+   },
+   {
+    "id": "AQY872_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 2382,
+    "test_hours_valid": 2383,
+    "fit_scoreable_hours": 2338,
+    "scoreable_test_hours": {
+     "1": 498,
+     "3": 498,
+     "6": 498,
+     "12": 498,
+     "24": 498,
+     "72": 498,
+     "168": 498
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2990,
+     "cal1": 3976,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY872_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 2432,
+    "test_hours_valid": 2433,
+    "fit_scoreable_hours": 1503,
+    "scoreable_test_hours": {
+     "1": 1901,
+     "3": 1901,
+     "6": 1901,
+     "12": 1901,
+     "24": 1901,
+     "72": 1901,
+     "168": 1901
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 4511,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY873_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 2651,
+    "test_hours_valid": 2652,
+    "fit_scoreable_hours": 2564,
+    "scoreable_test_hours": {
+     "1": 1480,
+     "3": 1480,
+     "6": 1480,
+     "12": 1480,
+     "24": 1480,
+     "72": 1480,
+     "168": 1480
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 415,
+     "cal1": 5245,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY873_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 2404,
+    "test_hours_valid": 2404,
+    "fit_scoreable_hours": 1576,
+    "scoreable_test_hours": {
+     "1": 2178,
+     "3": 2178,
+     "6": 2178,
+     "12": 2178,
+     "24": 2178,
+     "72": 2178,
+     "168": 2178
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 4856,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY874_1_London",
+    "cluster": "London",
+    "fit_hours_valid": 3084,
+    "test_hours_valid": 3085,
+    "fit_scoreable_hours": 2943,
+    "scoreable_test_hours": {
+     "1": 772,
+     "3": 772,
+     "6": 772,
+     "12": 772,
+     "24": 772,
+     "72": 772,
+     "168": 772
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1037,
+     "cal1": 5227,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY874_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 822,
+    "test_hours_valid": 822,
+    "fit_scoreable_hours": 822,
+    "scoreable_test_hours": {
+     "1": 822,
+     "3": 822,
+     "6": 822,
+     "12": 822,
+     "24": 822,
+     "72": 822,
+     "168": 822
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2055,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY874_2_London",
+    "cluster": "London",
+    "fit_hours_valid": 1042,
+    "test_hours_valid": 1043,
+    "fit_scoreable_hours": 854,
+    "scoreable_test_hours": {
+     "1": 1043,
+     "3": 1043,
+     "6": 1043,
+     "12": 1043,
+     "24": 1043,
+     "72": 1043,
+     "168": 1043
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 2419,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY874_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1109,
+    "test_hours_valid": 1110,
+    "fit_scoreable_hours": 1109,
+    "scoreable_test_hours": {
+     "1": 1110,
+     "3": 1110,
+     "6": 1110,
+     "12": 1110,
+     "24": 1110,
+     "72": 1110,
+     "168": 1110
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 2774,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY875_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 858,
+    "test_hours_valid": 859,
+    "fit_scoreable_hours": 858,
+    "scoreable_test_hours": {
+     "1": 859,
+     "3": 859,
+     "6": 859,
+     "12": 859,
+     "24": 859,
+     "72": 859,
+     "168": 859
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2147,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY875_1_York",
+    "cluster": "York",
+    "fit_hours_valid": 72,
+    "test_hours_valid": 73,
+    "fit_scoreable_hours": 72,
+    "scoreable_test_hours": {
+     "1": 73,
+     "3": 73,
+     "6": 73,
+     "12": 73,
+     "24": 73,
+     "72": 73,
+     "168": 73
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 181,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY875_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 932,
+    "test_hours_valid": 933,
+    "fit_scoreable_hours": 612,
+    "scoreable_test_hours": {
+     "1": 854,
+     "3": 854,
+     "6": 854,
+     "12": 854,
+     "24": 854,
+     "72": 854,
+     "168": 854
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 1932,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "AQY875_2_York",
+    "cluster": "York",
+    "fit_hours_valid": 4274,
+    "test_hours_valid": 4275,
+    "fit_scoreable_hours": 3757,
+    "scoreable_test_hours": {
+     "1": 3889,
+     "3": 3889,
+     "6": 3889,
+     "12": 3889,
+     "24": 3889,
+     "72": 3889,
+     "168": 3889
+    },
+    "eligible": true,
+    "quant_product": "cal1",
+    "quant_R": "2021-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, AQY: OOB (Dec 2019-Apr 2020) Cal1 (Mar 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     449400,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 9677,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Ari063_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 4935,
+    "test_hours_valid": 4936,
+    "fit_scoreable_hours": 4225,
+    "scoreable_test_hours": {
+     "1": 4205,
+     "3": 4205,
+     "6": 4205,
+     "12": 4205,
+     "24": 4205,
+     "72": 4205,
+     "168": 4205
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-05-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, Ari: OOB (Dec 2019-Jul 2020) Cal1 (Jul 2020-Apr 2021) Cal2 (Apr 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     450120,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 4091,
+     "cal1": 5737,
+     "cal2": 10886
+    }
+   },
+   {
+    "id": "Ari078_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 5189,
+    "test_hours_valid": 5190,
+    "fit_scoreable_hours": 5189,
+    "scoreable_test_hours": {
+     "1": 5136,
+     "3": 5136,
+     "6": 5136,
+     "12": 5136,
+     "24": 5136,
+     "72": 5136,
+     "168": 5136
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-05-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, Ari: OOB (Dec 2019-Jul 2020) Cal1 (Jul 2020-Apr 2021) Cal2 (Apr 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     450120,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1737,
+     "cal1": 3914,
+     "cal2": 12908
+    }
+   },
+   {
+    "id": "Ari086_1_London",
+    "cluster": "London",
+    "fit_hours_valid": 4023,
+    "test_hours_valid": 4024,
+    "fit_scoreable_hours": 3942,
+    "scoreable_test_hours": {
+     "1": 3603,
+     "3": 3603,
+     "6": 3603,
+     "12": 3603,
+     "24": 3603,
+     "72": 3603,
+     "168": 3603
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-05-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, Ari: OOB (Dec 2019-Jul 2020) Cal1 (Jul 2020-Apr 2021) Cal2 (Apr 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     450120,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 3101,
+     "cal1": 4934,
+     "cal2": 9553
+    }
+   },
+   {
+    "id": "Ari086_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 5189,
+    "test_hours_valid": 5190,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 2774,
+     "3": 2774,
+     "6": 2774,
+     "12": 2774,
+     "24": 2774,
+     "72": 2774,
+     "168": 2774
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2021-05-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, Ari: OOB (Dec 2019-Jul 2020) Cal1 (Jul 2020-Apr 2021) Cal2 (Apr 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     450120,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1735,
+     "cal1": 0,
+     "cal2": 2774
+    }
+   },
+   {
+    "id": "Ari093_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 5189,
+    "test_hours_valid": 5190,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 2439,
+     "3": 2439,
+     "6": 2439,
+     "12": 2439,
+     "24": 2439,
+     "72": 2439,
+     "168": 2439
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2021-05-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, Ari: OOB (Dec 2019-Jul 2020) Cal1 (Jul 2020-Apr 2021) Cal2 (Apr 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     450120,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 761,
+     "cal1": 0,
+     "cal2": 2439
+    }
+   },
+   {
+    "id": "Ari093_1_York",
+    "cluster": "York",
+    "fit_hours_valid": 3987,
+    "test_hours_valid": 3988,
+    "fit_scoreable_hours": 3987,
+    "scoreable_test_hours": {
+     "1": 3987,
+     "3": 3987,
+     "6": 3987,
+     "12": 3987,
+     "24": 3987,
+     "72": 3987,
+     "168": 3987
+    },
+    "eligible": true,
+    "quant_product": "cal2",
+    "quant_R": "2021-05-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, Ari: OOB (Dec 2019-Jul 2020) Cal1 (Jul 2020-Apr 2021) Cal2 (Apr 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     450120,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2495,
+     "cal1": 5641,
+     "cal2": 9964
+    }
+   },
+   {
+    "id": "Atm1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Atm2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "IMB1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1539,
+    "test_hours_valid": 1540,
+    "fit_scoreable_hours": 1539,
+    "scoreable_test_hours": {
+     "1": 1309,
+     "3": 1309,
+     "6": 1309,
+     "12": 1309,
+     "24": 1309,
+     "72": 1309,
+     "168": 1309
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-10-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, IMB: OOB (Jun-Sep 2021) Cal1 (Sep 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     453792,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1765,
+     "cal1": 3618,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "IMB1_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1539,
+    "test_hours_valid": 1540,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-10-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, IMB: OOB (Jun-Sep 2021) Cal1 (Sep 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     453792,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "IMB1_3_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1539,
+    "test_hours_valid": 1540,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-10-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, IMB: OOB (Jun-Sep 2021) Cal1 (Sep 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     453792,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "IMB2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 3731,
+    "test_hours_valid": 3732,
+    "fit_scoreable_hours": 3330,
+    "scoreable_test_hours": {
+     "1": 3515,
+     "3": 3515,
+     "6": 3515,
+     "12": 3515,
+     "24": 3515,
+     "72": 3515,
+     "168": 3515
+    },
+    "eligible": true,
+    "quant_product": "cal1",
+    "quant_R": "2021-10-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, IMB: OOB (Jun-Sep 2021) Cal1 (Sep 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     453792,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1804,
+     "cal1": 8563,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "IMB2_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 3731,
+    "test_hours_valid": 3732,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-10-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, IMB: OOB (Jun-Sep 2021) Cal1 (Sep 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     453792,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "IMB2_3_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 3731,
+    "test_hours_valid": 3732,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-10-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, IMB: OOB (Jun-Sep 2021) Cal1 (Sep 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     453792,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Mod1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Mod2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Mod3_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "NS1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1966,
+    "test_hours_valid": 1967,
+    "fit_scoreable_hours": 1961,
+    "scoreable_test_hours": {
+     "1": 1967,
+     "3": 1967,
+     "6": 1967,
+     "12": 1967,
+     "24": 1967,
+     "72": 1967,
+     "168": 1967
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2022-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, NS: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Mar 2022) Cal2 (Mar-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     458160,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1631,
+     "cal1": 4181,
+     "cal2": 4911
+    }
+   },
+   {
+    "id": "NS2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1966,
+    "test_hours_valid": 1967,
+    "fit_scoreable_hours": 1961,
+    "scoreable_test_hours": {
+     "1": 1967,
+     "3": 1967,
+     "6": 1967,
+     "12": 1967,
+     "24": 1967,
+     "72": 1967,
+     "168": 1967
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2022-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, NS: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Mar 2022) Cal2 (Mar-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     458160,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1631,
+     "cal1": 4175,
+     "cal2": 4911
+    }
+   },
+   {
+    "id": "NS3_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1966,
+    "test_hours_valid": 1967,
+    "fit_scoreable_hours": 1961,
+    "scoreable_test_hours": {
+     "1": 1967,
+     "3": 1967,
+     "6": 1967,
+     "12": 1967,
+     "24": 1967,
+     "72": 1967,
+     "168": 1967
+    },
+    "eligible": false,
+    "quant_product": "cal2",
+    "quant_R": "2022-04-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, NS: OOB (Jun-Aug 2021) Cal1 (Aug 2021-Mar 2022) Cal2 (Mar-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     458160,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 1619,
+     "cal1": 4152,
+     "cal2": 4911
+    }
+   },
+   {
+    "id": "PA10_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA10_1_York",
+    "cluster": "York",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA2_1_London",
+    "cluster": "London",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA3_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA4_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA5_1_London",
+    "cluster": "London",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA5_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA6_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA7_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA7_1_York",
+    "cluster": "York",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA8_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA8_1_York",
+    "cluster": "York",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA9_1_London",
+    "cluster": "London",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "PA9_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Poll1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 4317,
+    "test_hours_valid": 4318,
+    "fit_scoreable_hours": 4010,
+    "scoreable_test_hours": {
+     "1": 3662,
+     "3": 3662,
+     "6": 3662,
+     "12": 3662,
+     "24": 3662,
+     "72": 3662,
+     "168": 3662
+    },
+    "eligible": true,
+    "quant_product": "cal1",
+    "quant_R": "2021-08-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, Poll: OOB (Jun-Jul 2021) Cal1 (Jul 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     452328,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 851,
+     "cal1": 8111,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Poll2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 4317,
+    "test_hours_valid": 4318,
+    "fit_scoreable_hours": 4315,
+    "scoreable_test_hours": {
+     "1": 3948,
+     "3": 3948,
+     "6": 3948,
+     "12": 3948,
+     "24": 3948,
+     "72": 3948,
+     "168": 3948
+    },
+    "eligible": true,
+    "quant_product": "cal1",
+    "quant_R": "2021-08-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, Poll: OOB (Jun-Jul 2021) Cal1 (Jul 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     452328,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 804,
+     "cal1": 9822,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Prax1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 340,
+    "test_hours_valid": 340,
+    "fit_scoreable_hours": 340,
+    "scoreable_test_hours": {
+     "1": 340,
+     "3": 340,
+     "6": 340,
+     "12": 340,
+     "24": 340,
+     "72": 340,
+     "168": 340
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 850,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Prax2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 341,
+    "test_hours_valid": 342,
+    "fit_scoreable_hours": 341,
+    "scoreable_test_hours": {
+     "1": 342,
+     "3": 342,
+     "6": 342,
+     "12": 342,
+     "24": 342,
+     "72": 342,
+     "168": 342
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 854,
+     "cal1": "unusable (iii)",
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "SA1_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 3147,
+    "test_hours_valid": 3148,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-12-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, SA: OOB (Jun-Nov 2021) Cal1 (Nov 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     455256,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "SA2_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 3147,
+    "test_hours_valid": 3148,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-12-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, SA: OOB (Jun-Nov 2021) Cal1 (Nov 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     455256,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "SA3_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 3147,
+    "test_hours_valid": 3148,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2021-12-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 12, SA: OOB (Jun-Nov 2021) Cal1 (Nov 2021-Oct 2022)",
+    "quant_window_hours_since_1970": [
+     455256,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep188_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 9202,
+    "test_hours_valid": 9202,
+    "fit_scoreable_hours": 9202,
+    "scoreable_test_hours": {
+     "1": 9194,
+     "3": 9194,
+     "6": 9194,
+     "12": 9194,
+     "24": 9194,
+     "72": 9194,
+     "168": 9194
+    },
+    "eligible": true,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 22997,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep309_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1917,
+    "test_hours_valid": 1918,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 1918,
+     "3": 1918,
+     "6": 1918,
+     "12": 1918,
+     "24": 1918,
+     "72": 1918,
+     "168": 1918
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2539,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep309_1_York",
+    "cluster": "York",
+    "fit_hours_valid": 7500,
+    "test_hours_valid": 7500,
+    "fit_scoreable_hours": 3474,
+    "scoreable_test_hours": {
+     "1": 7500,
+     "3": 7500,
+     "6": 7500,
+     "12": 7500,
+     "24": 7500,
+     "72": 7500,
+     "168": 7500
+    },
+    "eligible": true,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 14724,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep311_1_London",
+    "cluster": "London",
+    "fit_hours_valid": 2363,
+    "test_hours_valid": 2364,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 926,
+     "3": 926,
+     "6": 926,
+     "12": 926,
+     "24": 926,
+     "72": 926,
+     "168": 926
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 926,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep311_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 0,
+    "test_hours_valid": 0,
+    "fit_scoreable_hours": 0,
+    "scoreable_test_hours": {
+     "1": 0,
+     "3": 0,
+     "6": 0,
+     "12": 0,
+     "24": 0,
+     "72": 0,
+     "168": 0
+    },
+    "eligible": false,
+    "quant_product": "cal1",
+    "quant_R": "2020-06-01T00:00Z",
+    "quant_R_source": "(ii) Diez et al. 2024 Table 11, Zep: OOB (Dec 2019-May 2020) Cal1 (May 2020-Oct 2022); **Zephyr only calibrated NO",
+    "quant_window_hours_since_1970": [
+     442104,
+     null
+    ],
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 0,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep311_2_London",
+    "cluster": "London",
+    "fit_hours_valid": 2647,
+    "test_hours_valid": 2648,
+    "fit_scoreable_hours": 2647,
+    "scoreable_test_hours": {
+     "1": 2157,
+     "3": 2157,
+     "6": 2157,
+     "12": 2157,
+     "24": 2157,
+     "72": 2157,
+     "168": 2157
+    },
+    "eligible": true,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 6127,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep311_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 963,
+    "test_hours_valid": 964,
+    "fit_scoreable_hours": 963,
+    "scoreable_test_hours": {
+     "1": 964,
+     "3": 964,
+     "6": 964,
+     "12": 964,
+     "24": 964,
+     "72": 964,
+     "168": 964
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 2409,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep344_1_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 6918,
+    "test_hours_valid": 6918,
+    "fit_scoreable_hours": 2875,
+    "scoreable_test_hours": {
+     "1": 6815,
+     "3": 6815,
+     "6": 6815,
+     "12": 6815,
+     "24": 6815,
+     "72": 6815,
+     "168": 6815
+    },
+    "eligible": true,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 13149,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   },
+   {
+    "id": "Zep344_2_Manchester",
+    "cluster": "Manchester",
+    "fit_hours_valid": 1681,
+    "test_hours_valid": 1682,
+    "fit_scoreable_hours": 1630,
+    "scoreable_test_hours": {
+     "1": 1015,
+     "3": 1015,
+     "6": 1015,
+     "12": 1015,
+     "24": 1015,
+     "72": 1015,
+     "168": 1015
+    },
+    "eligible": false,
+    "quant_product": "out-of-box",
+    "quant_R": "-inf",
+    "quant_R_source": "out-of-box: R = -inf (rule D.1)",
+    "quant_window_hours_since_1970": "hours with an out-of-box NO2 value",
+    "quant_scoreable_hours_by_product": {
+     "out-of-box": 3482,
+     "cal1": 0,
+     "cal2": "unusable (iii)"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+H31 O1 PRE-REGISTRATION (mentor run) - version 1.1
+v1.0 frozen 2026-11-29 (sha256 78cdd9d215cfffa28d42ecbbd18c136deb1c9cbf567e84fa7ffb0e2c1515e25a). v1.1 frozen 2026-11-29 after
+investor review investor_H31_mentor_runbook_review_2026-11-29.md (B1-B3, M1-M4), BEFORE any O1 cell was computed on real data.
+No O1 result exists anywhere; the only runs so far are synthetic (smoke test, investor repro scripts).
+The P0 pre-registration (experiment_data/H31_pilot_2026-11-24/PREREG.txt, plan v1.4) produced no results file; its GO/NO-GO
+rule is NOT reused. Reused from P0 without change: datasets, node lock (vendor/exclusions_P0_1.json sha256 8eee3cb7...8174),
+loaders, point models, time split, delay grids (vendor/*.py, byte-identical copies). KT, UP-OCP and DtACI are the kit's own
+classes in kit/methods.py (v1.1 changes in section 8).
+Hash convention: sha256 of this file after CRLF->LF; value stored in PREREG_O1.sha256; every kit script aborts on mismatch.
+
+1. QUESTION (outcome-neutral)
+Under delayed reference labels on low-cost air-sensor networks (SensEURCity NO2, QUANT NO2; delay = simulated reference
+release lag d in {1,3,6,12,24,72,168} h) and on h-step PM2.5 forecasting (Beijing; delay = horizon h in {1,2,3,6,12,24,48} h),
+how much of the interval-score and coverage behaviour of online conformal intervals is controlled by
+  L1 point-level delayed bias correction (BC-ACI centring, arXiv 2604.13253 Alg. 1) - off / on,
+  L2 the ACI step rule - fixed gamma / delay-only gamma(D) / persistence-aware gamma(D / L_hat_t),
+  L3 expert or parameter-free calibration - FACI (DtACI Alg. 2), KT, UP-OCP, AcMCP-approx?
+Method delta under test: bc_aci_grhat (BC centring + persistence-aware step), config/study_O1.json.
+
+2. METRICS (kit/metrics.py), test segment only
+coverage (pooled hours), |coverage - 0.90|, mean width, mean interval score IS (alpha = 0.10),
+normIS = per (node, delay) sum IS(method) / sum IS(split_cp), averaged over nodes; rolling coverage error = mean over 168 h
+calendar blocks with >= 84 scored hours of |block coverage - 0.90|.
+Coverage-valid(method, dataset) = |pooled coverage - 0.90| <= 0.01 at EVERY delay of the dataset.
+
+3. CONFIRMATORY CONTRASTS (9 per dataset x 3 datasets = family of 27, Holm, familywise alpha 0.05)
+D(X -> Y) = mean over (node, delay) cells of normIS(X) - normIS(Y); D > 0 means Y (challenger) is better.
+  L1_bc_at_fixed      aci_fixed     -> bc_aci_fixed
+  L2_grhat_vs_fixed   aci_fixed     -> aci_grhat
+  L2_grhat_vs_gdelay  aci_gdelay    -> aci_grhat
+  L3_faci_vs_fixed    aci_fixed     -> faci
+  INT_grhat_on_bc     bc_aci_fixed  -> bc_aci_grhat
+  DELTA_vs_bc_faci    bc_faci       -> bc_aci_grhat
+  DELTA_vs_acmcp      acmcp_approx  -> bc_aci_grhat
+  DELTA_vs_kt         kt            -> bc_aci_grhat
+  DELTA_vs_upocp      upocp         -> bc_aci_grhat
+Test: non-overlapping 168 h calendar-block bootstrap (same multinomial block draw for every cell of a dataset), B = 10000,
+seed child [0] of SeedSequence(20261129); two-sided H0-centred p = (1 + #{|D*_b - D| >= |D|}) / (1 + B); basic 95 % CI.
+
+4. PRE-STATED READINGS (written before any result)
+R-L1  L1 "matters" on a dataset iff L1_bc_at_fixed has p_holm < 0.05; sign gives direction. Reported for all 3 datasets.
+R-L2  persistence beyond delay "matters" iff L2_grhat_vs_gdelay has p_holm < 0.05 and D > 0 on >= 2 of 3 datasets.
+R-INT persistence adds on top of BC iff INT_grhat_on_bc has D > 0, p_holm < 0.05 on >= 2 of 3 datasets.
+R-DELTA method delta SUPPORTED iff, on >= 2 of 3 datasets, ALL FOUR DELTA_* contrasts have D > 0 and p_holm < 0.05, AND
+      bc_aci_grhat is coverage-valid on those datasets. Anything else = NOT SUPPORTED. A coverage-invalid challenger cannot
+      be called better, whatever its interval score.
+Paper under each outcome: SUPPORTED -> "persistence-aware step on bias-corrected scores beats BC-FACI, AcMCP-approx, KT,
+      UP-OCP under delayed labels"; NOT SUPPORTED -> outcome-neutral decomposition paper (which of L1/L2/L3 controls the
+      error under delay, with the negative result for the method delta stated in the abstract). Neither outcome is hidden.
+
+5. PILOT (feasibility only, outcome-blind; kit/pilot_check.py) - every gate must PASS before the full run
+P0 PREREG hash matches. P1 smoke test ALL PASS. P2 every data file sha256 (and Zenodo md5) matches config/data_manifest.json.
+P3 scoreable test hours == node lock for every (node, delay) of all 3 datasets. P4a pilot cells (tuning hours only): every
+candidate finite, information-timing violations = 0 (audit = label hour + delay <= feed hour, from the feed log). P4b one pilot cell recomputed byte-identical. P5 projected full wall time <= 48 h.
+A pilot FAIL is a STOP-and-report, never a reason to change a threshold.
+
+6. STOP / INTEGRITY RULES
+No threshold, grid, method or dataset may change after this file is hashed. A needed change = PREREG_O1 v1.2 with written
+reason BEFORE any test-segment number is opened. Test-segment outputs are not inspected before kit/self_check.py passes:
+run order is select -> matrix -> selfcheck (S1-S9) -> metrics; metrics.py refuses to run without SELF-CHECK ALL PASS and
+prints no metric value.
+Fallbacks in selection are logged in selections.json and reported. No node is dropped after the lock.
+
+7. DEVIATIONS FROM SOURCE PAPERS (declared)
+BC-ACI: shared window W = 720 (paper n = 200); shared 'higher' quantile rule; gamma not re-selected after correction.
+AcMCP: approximation (component (ii) omitted; tan-integrator constants per arXiv 2307.16895 Appendix B with delta = 0.01).
+Persistence prior from the model_fit segment (P0 used tuning). Delays on SensEURCity and QUANT are simulated release lags.
+Quantile clipping (vendor/h31core.win_quantile): alpha_t <= 0 returns the window maximum and alpha_t >= 1 returns 0, where
+Gibbs & Candes use the infinite set and the empty set; the deterministic ACI long-run coverage bound therefore does not
+apply verbatim to the kit's ACI arms.
+(a, b) of gdelay and grhat are tuned on Beijing (M1, x = climatology anomaly) and transferred unchanged to the M2 datasets
+(x = calibration residual).
+
+8. CHANGES v1.0 -> v1.1 (all before any real-data cell)
+B1 KT and UP-OCP under delay D run as D interleaved copies only (each copy runs the paper's recursion exactly); the single-copy
+   stale form is removed because its bet is settled against a newer wealth (KT: coverage 0.0000, width nan at D = 24, 168 on
+   the smoke stream; UP-OCP: width 1.12e25 at D = 168; investor review out/s5c). Neither paper treats delayed feedback.
+B2 Selection ranks any non-finite tuning normIS or width as +inf, excludes it and logs FALLBACK in selections.json.
+M2 Information-timing audit computed after the loop from the feed log (label hour + declared delay <= feed hour); smoke T6b
+   injects 1 h of leakage and requires the audit to fire.
+M3 DtACI eta corrected to the paper's p.9 form sqrt(3/500) sqrt((log(k*500)+2)/((1-alpha)^2 alpha^2)) (v1.0: alpha^3).
+M1 Run order and metrics.py gate as in section 6.
+Smoke test: width-finite and width <= 10 x 2 z_0.95 checks for every T2 method; coverage of KT/UP-OCP gated only at D = 1;
+   at D = 24, 168 they are reported (INFO) because a copy sees only about T/D rounds; T2c checks KT and UP-OCP at D = 24
+   against an independent per-copy re-implementation of each paper's pseudocode. These smoke changes were made after the
+   investor's synthetic runs; they are code-correctness checks, not scientific gates.

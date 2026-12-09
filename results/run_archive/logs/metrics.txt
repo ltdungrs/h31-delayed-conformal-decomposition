@@ -1,0 +1,3 @@
+﻿written analysis_O1.json sha256 e3af9518bb132dca0714aed9ee7794cfd687163a80a2bd9fb4360ed75760e7c8
+written analysis_summary.txt sha256 9aad153ba351a0701cf77a7e3dc5ead81425aff5706dc02f2dc27f1e7bbb7d98
+27 contrasts computed (values not printed; do not open before packaging)

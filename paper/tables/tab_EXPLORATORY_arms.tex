@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Exploratory (not pre-registered).} Mean normIS over the delay grid (lower is better; split CP $=1$ by definition) and the range of pooled coverage over the delays. $\checkmark$: coverage-valid ($|\text{coverage}-0.9|\le 0.01$ at every delay, PREREG \S2). These rankings are descriptive and carry no test.}
+\label{tab:arms}
+\begin{tabular}{lrrcrrcrrc}
+\toprule
+ & \multicolumn{3}{c}{Beijing} & \multicolumn{3}{c}{QUANT} & \multicolumn{3}{c}{SensEURCity}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}Arm & normIS & coverage range & valid & normIS & coverage range & valid & normIS & coverage range & valid\\
+\midrule
+\texttt{split\_\allowbreak{}cp} & 1.0000 & [0.8968, 0.9125] &  & 1.0000 & [0.8229, 0.8229] &  & 1.0000 & [0.8393, 0.8393] & \\
+\texttt{aci\_\allowbreak{}fixed} & 0.9699 & [0.8988, 0.9009] & $\checkmark$ & 0.8255 & [0.9000, 0.9061] & $\checkmark$ & 0.9162 & [0.8997, 0.9144] & \\
+\texttt{aci\_\allowbreak{}gdelay} & 0.9673 & [0.8988, 0.9009] & $\checkmark$ & 0.8370 & [0.9002, 0.9061] & $\checkmark$ & 0.9288 & [0.9013, 0.9103] & \\
+\texttt{aci\_\allowbreak{}grhat} & 0.9718 & [0.8979, 0.9011] & $\checkmark$ & 0.8446 & [0.8998, 0.9061] & $\checkmark$ & 0.9392 & [0.9047, 0.9103] & \\
+\texttt{faci} & 0.9442 & [0.8880, 0.9012] &  & 0.8004 & [0.9011, 0.9052] & $\checkmark$ & 0.8687 & [0.9002, 0.9064] & $\checkmark$\\
+\texttt{kt} & 0.9560 & [0.8424, 0.8939] &  & 0.8411 & [0.7795, 0.8933] &  & 0.9244 & [0.7296, 0.8907] & \\
+\texttt{upocp} & 0.9368 & [0.8601, 0.8938] &  & 0.8725 & [0.8087, 0.8905] &  & 0.9459 & [0.7914, 0.8881] & \\
+\texttt{acmcp\_\allowbreak{}approx} & 1.4525 & [0.8977, 0.9040] & $\checkmark$ & 1.3849 & [0.8935, 0.9107] &  & 1.4225 & [0.8985, 0.9050] & $\checkmark$\\
+\texttt{bc\_\allowbreak{}aci\_\allowbreak{}fixed} & 1.0255 & [0.8985, 0.9010] & $\checkmark$ & 0.7194 & [0.8999, 0.9023] & $\checkmark$ & 0.7460 & [0.8993, 0.9119] & \\
+\texttt{bc\_\allowbreak{}aci\_\allowbreak{}gdelay} & 1.0245 & [0.8985, 0.9010] & $\checkmark$ & 0.7240 & [0.8997, 0.9023] & $\checkmark$ & 0.7431 & [0.8986, 0.9071] & $\checkmark$\\
+\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & 1.0275 & [0.8985, 0.9014] & $\checkmark$ & 0.7270 & [0.8992, 0.9024] & $\checkmark$ & 0.7454 & [0.8999, 0.9071] & $\checkmark$\\
+\texttt{bc\_\allowbreak{}faci} & 1.0001 & [0.8874, 0.9011] &  & 0.7051 & [0.8976, 0.9061] & $\checkmark$ & 0.7217 & [0.8908, 0.9059] & $\checkmark$\\
+\bottomrule
+\end{tabular}
+\end{table}

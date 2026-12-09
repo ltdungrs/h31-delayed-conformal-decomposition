@@ -1,0 +1,97 @@
+key	value	stdout_line	derivation	uses_in_manuscript
+EXPL.beijing.acmcp_approx.mean_normIS	1.4525	out/stdout_s02_exploratory_and_recompute.txt:33	mean over delays of per_method norm_is	1
+EXPL.beijing.bc_faci.cov_max	0.9011	out/stdout_s02_exploratory_and_recompute.txt:51	max over delays of pooled coverage	1
+EXPL.beijing.bc_faci.cov_min	0.8874	out/stdout_s02_exploratory_and_recompute.txt:50	min over delays of pooled coverage	1
+EXPL.beijing.best_valid	aci_gdelay	out/stdout_s02_exploratory_and_recompute.txt:54	lowest mean normIS among coverage-valid arms	1
+EXPL.beijing.best_valid_normIS	0.9673	out/stdout_s02_exploratory_and_recompute.txt:55	its mean normIS	1
+EXPL.beijing.delta_rank	6/7	out/stdout_s02_exploratory_and_recompute.txt:56	rank of bc_aci_grhat among coverage-valid arms	1
+EXPL.gdelay_gamma.d1	0.01	out/stdout_s02_exploratory_and_recompute.txt:172	clip(0.05/(1+4*d), 0.001, 0.1)	1
+EXPL.gdelay_gamma.d24	0.001	out/stdout_s02_exploratory_and_recompute.txt:177	clip(0.05/(1+4*d), 0.001, 0.1)	1
+EXPL.n_valid_all3	2	out/stdout_s02_exploratory_and_recompute.txt:165	count	1
+EXPL.quant.acmcp_approx.mean_normIS	1.3849	out/stdout_s02_exploratory_and_recompute.txt:86	mean over delays of per_method norm_is	1
+EXPL.quant.best_valid	bc_faci	out/stdout_s02_exploratory_and_recompute.txt:107	lowest mean normIS among coverage-valid arms	1
+EXPL.quant.best_valid_normIS	0.7051	out/stdout_s02_exploratory_and_recompute.txt:108	its mean normIS	1
+EXPL.quant.delta_rank	4/8	out/stdout_s02_exploratory_and_recompute.txt:109	rank of bc_aci_grhat among coverage-valid arms	1
+EXPL.senseurcity.acmcp_approx.mean_normIS	1.4225	out/stdout_s02_exploratory_and_recompute.txt:139	mean over delays of per_method norm_is	1
+EXPL.senseurcity.best_valid	bc_faci	out/stdout_s02_exploratory_and_recompute.txt:160	lowest mean normIS among coverage-valid arms	1
+EXPL.senseurcity.best_valid_normIS	0.7217	out/stdout_s02_exploratory_and_recompute.txt:161	its mean normIS	1
+EXPL.senseurcity.delta_rank	3/5	out/stdout_s02_exploratory_and_recompute.txt:162	rank of bc_aci_grhat among coverage-valid arms	1
+EXPL.valid_all3	bc_aci_gdelay, bc_aci_grhat	out/stdout_s02_exploratory_and_recompute.txt:164	arms coverage-valid on all 3 datasets	1
+L2.max_absD	0.0230	out/stdout_s01_confirmatory.txt:203	max |D| over the 6 L2 contrasts	1
+L2.max_absD_pct	2.3	out/stdout_s01_confirmatory.txt:204	same, in % of the split_cp interval score (normIS units x 100)	1
+R-DELTA.n_pass	0	out/stdout_s01_confirmatory.txt:193	PREREG s4 R-DELTA	1
+R-INT.n_pos	0	out/stdout_s01_confirmatory.txt:184	PREREG s4 R-INT: D>0 and p_holm<0.05	1
+W	720	out/stdout_s01_confirmatory.txt:9	study_O1.json nominal.window_W	2
+alpha	0.1	out/stdout_s01_confirmatory.txt:8	study_O1.json nominal.alpha	2
+analysis.sha256	e3af9518bb132dca0714aed9ee7794cfd687163a80a2bd9fb4360ed75760e7c8	out/stdout_s01_confirmatory.txt:1	sha256 (CRLF->LF) of analysis_O1.json	1
+beijing.DELTA_vs_bc_faci.D	-0.0274	out/stdout_s01_confirmatory.txt:68	analysis_O1.json	2
+beijing.DELTA_vs_bc_faci.hi	-0.0113	out/stdout_s01_confirmatory.txt:70	analysis_O1.json ci95[1]	1
+beijing.DELTA_vs_bc_faci.lo	-0.0406	out/stdout_s01_confirmatory.txt:69	analysis_O1.json ci95[0]	1
+beijing.DELTA_vs_bc_faci.pholm	0.0072	out/stdout_s01_confirmatory.txt:71	analysis_O1.json p_holm	1
+beijing.DELTA_vs_kt.D	-0.0715	out/stdout_s01_confirmatory.txt:78	analysis_O1.json	1
+beijing.DELTA_vs_upocp.D	-0.0907	out/stdout_s01_confirmatory.txt:83	analysis_O1.json	1
+beijing.INT_grhat_on_bc.pholm	0.1176	out/stdout_s01_confirmatory.txt:66	analysis_O1.json p_holm	1
+beijing.L1_bc_at_fixed.D	-0.0556	out/stdout_s01_confirmatory.txt:43	analysis_O1.json	2
+beijing.L1_bc_at_fixed.hi	-0.0368	out/stdout_s01_confirmatory.txt:45	analysis_O1.json ci95[1]	1
+beijing.L1_bc_at_fixed.lo	-0.0723	out/stdout_s01_confirmatory.txt:44	analysis_O1.json ci95[0]	1
+beijing.L1_bc_at_fixed.pholm	0.0027	out/stdout_s01_confirmatory.txt:46	analysis_O1.json p_holm	1
+beijing.L1_bc_at_fixed.win	0.05	out/stdout_s01_confirmatory.txt:47	analysis_O1.json cell_win_frac	1
+beijing.L2_grhat_vs_gdelay.D	-0.0045	out/stdout_s01_confirmatory.txt:53	analysis_O1.json	1
+beijing.L2_grhat_vs_gdelay.pholm	0.0138	out/stdout_s01_confirmatory.txt:56	analysis_O1.json p_holm	1
+beijing.L2_grhat_vs_gdelay.win	0.23	out/stdout_s01_confirmatory.txt:57	analysis_O1.json cell_win_frac	1
+beijing.L3_faci_vs_fixed.D	+0.0257	out/stdout_s01_confirmatory.txt:58	analysis_O1.json	1
+beijing.L3_faci_vs_fixed.pholm	0.0098	out/stdout_s01_confirmatory.txt:61	analysis_O1.json p_holm	1
+boot.B	10000	out/stdout_s01_confirmatory.txt:3	PREREG_O1 s3 (B = 10000)	3
+boot.pholm_min	0.0027	out/stdout_s01_confirmatory.txt:5	27/(1+B)	1
+boot.pmin	0.0001	out/stdout_s01_confirmatory.txt:4	1/(1+B)	1
+n_contrasts	27	out/stdout_s01_confirmatory.txt:6	analysis_O1.json contrasts	7
+n_sig_holm	23	out/stdout_s01_confirmatory.txt:7	analysis_O1.json p_holm<0.05	1
+prereg.sha256_lf	c8d3815d46ef95ee35aaaf17cced2467db603de3f584835c1e0158867b2de144	out/stdout_s01_confirmatory.txt:2	mentor_kit/PREREG_O1.txt	1
+quant.DELTA_vs_bc_faci.D	-0.0219	out/stdout_s01_confirmatory.txt:113	analysis_O1.json	2
+quant.DELTA_vs_bc_faci.hi	-0.0165	out/stdout_s01_confirmatory.txt:115	analysis_O1.json ci95[1]	1
+quant.DELTA_vs_bc_faci.lo	-0.0265	out/stdout_s01_confirmatory.txt:114	analysis_O1.json ci95[0]	1
+quant.DELTA_vs_bc_faci.pholm	0.0027	out/stdout_s01_confirmatory.txt:116	analysis_O1.json p_holm	1
+quant.INT_grhat_on_bc.D	-0.0075	out/stdout_s01_confirmatory.txt:108	analysis_O1.json	1
+quant.INT_grhat_on_bc.pholm	0.0072	out/stdout_s01_confirmatory.txt:111	analysis_O1.json p_holm	1
+quant.L1_bc_at_fixed.D	+0.1061	out/stdout_s01_confirmatory.txt:88	analysis_O1.json	2
+quant.L1_bc_at_fixed.hi	+0.1242	out/stdout_s01_confirmatory.txt:90	analysis_O1.json ci95[1]	1
+quant.L1_bc_at_fixed.lo	+0.0890	out/stdout_s01_confirmatory.txt:89	analysis_O1.json ci95[0]	1
+quant.L1_bc_at_fixed.win	0.87	out/stdout_s01_confirmatory.txt:92	analysis_O1.json cell_win_frac	1
+quant.L2_grhat_vs_fixed.D	-0.0191	out/stdout_s01_confirmatory.txt:93	analysis_O1.json	1
+quant.L2_grhat_vs_fixed.pholm	0.0027	out/stdout_s01_confirmatory.txt:96	analysis_O1.json p_holm	1
+quant.L2_grhat_vs_gdelay.D	-0.0076	out/stdout_s01_confirmatory.txt:98	analysis_O1.json	1
+quant.L2_grhat_vs_gdelay.pholm	0.0027	out/stdout_s01_confirmatory.txt:101	analysis_O1.json p_holm	1
+quant.L2_grhat_vs_gdelay.win	0.09	out/stdout_s01_confirmatory.txt:102	analysis_O1.json cell_win_frac	1
+quant.L3_faci_vs_fixed.D	+0.0251	out/stdout_s01_confirmatory.txt:103	analysis_O1.json	1
+quant.L3_faci_vs_fixed.pholm	0.0027	out/stdout_s01_confirmatory.txt:106	analysis_O1.json p_holm	1
+quant.nodes_eligible	19	out/stdout_s01_confirmatory.txt:19	vendor/exclusions_P0_1.json eligible	1
+quant.nodes_total	76	out/stdout_s01_confirmatory.txt:18	vendor/exclusions_P0_1.json	1
+recompute.max_abs_diff_D	2.8e-16	out/stdout_s02_exploratory_and_recompute.txt:2	independent recompute vs analysis_O1.json D	1
+recompute.n_cell_files	371	out/stdout_s02_exploratory_and_recompute.txt:1	cells/*.csv	1
+selection.fallback	FALLBACK fixed_gamma senseurcity d=168	out/stdout_s01_confirmatory.txt:36	selections.json log	1
+selection.gdelay.a	0.05	out/stdout_s01_confirmatory.txt:39	selections.json g_pair	1
+selection.gdelay.b	4	out/stdout_s01_confirmatory.txt:40	selections.json g_pair	1
+selection.n_fallback	1	out/stdout_s01_confirmatory.txt:37	selections.json log	1
+selection.timing_violations	0	out/stdout_s01_confirmatory.txt:38	selections.json timing_violations	1
+selfcheck.n_checks	9	out/stdout_s01_confirmatory.txt:33	self_check_report.json checks	1
+selfcheck.s5	371/371 done	out/stdout_s01_confirmatory.txt:34	self_check_report.json S5	1
+selfcheck.violations	0	out/stdout_s01_confirmatory.txt:35	self_check_report.json S8	1
+senseurcity.DELTA_vs_bc_faci.D	-0.0238	out/stdout_s01_confirmatory.txt:158	analysis_O1.json	2
+senseurcity.DELTA_vs_bc_faci.hi	-0.0157	out/stdout_s01_confirmatory.txt:160	analysis_O1.json ci95[1]	1
+senseurcity.DELTA_vs_bc_faci.lo	-0.0296	out/stdout_s01_confirmatory.txt:159	analysis_O1.json ci95[0]	1
+senseurcity.DELTA_vs_bc_faci.pholm	0.0027	out/stdout_s01_confirmatory.txt:161	analysis_O1.json p_holm	1
+senseurcity.INT_grhat_on_bc.pholm	0.8153	out/stdout_s01_confirmatory.txt:156	analysis_O1.json p_holm	1
+senseurcity.L1_bc_at_fixed.D	+0.1702	out/stdout_s01_confirmatory.txt:133	analysis_O1.json	2
+senseurcity.L1_bc_at_fixed.hi	+0.1947	out/stdout_s01_confirmatory.txt:135	analysis_O1.json ci95[1]	1
+senseurcity.L1_bc_at_fixed.lo	+0.1498	out/stdout_s01_confirmatory.txt:134	analysis_O1.json ci95[0]	1
+senseurcity.L1_bc_at_fixed.win	0.94	out/stdout_s01_confirmatory.txt:137	analysis_O1.json cell_win_frac	1
+senseurcity.L2_grhat_vs_gdelay.D	-0.0104	out/stdout_s01_confirmatory.txt:143	analysis_O1.json	1
+senseurcity.L2_grhat_vs_gdelay.pholm	0.0027	out/stdout_s01_confirmatory.txt:146	analysis_O1.json p_holm	1
+senseurcity.L2_grhat_vs_gdelay.win	0.19	out/stdout_s01_confirmatory.txt:147	analysis_O1.json cell_win_frac	1
+senseurcity.L3_faci_vs_fixed.D	+0.0475	out/stdout_s01_confirmatory.txt:148	analysis_O1.json	1
+senseurcity.L3_faci_vs_fixed.pholm	0.0027	out/stdout_s01_confirmatory.txt:151	analysis_O1.json p_holm	1
+senseurcity.nodes_eligible	22	out/stdout_s01_confirmatory.txt:25	vendor/exclusions_P0_1.json eligible	1
+senseurcity.nodes_total	84	out/stdout_s01_confirmatory.txt:24	vendor/exclusions_P0_1.json	1
+tol	0.01	out/stdout_s01_confirmatory.txt:10	study_O1.json nominal.coverage_tolerance_abs	2
+total_cells	371	out/stdout_s01_confirmatory.txt:30	sum of dataset cells	2
+total_test_hours	2\,048\,162	out/stdout_s01_confirmatory.txt:31	sum of dataset test hours	1

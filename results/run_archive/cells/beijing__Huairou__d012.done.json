@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Huairou__d012",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 28918,
+ "n_rows": 1008,
+ "n_steps": 17209,
+ "nonfinite_rows": 0,
+ "scored_hours": 11281,
+ "seconds": 10.052776299999095,
+ "sha256": "dfc9e1735f9db55ce3adbed20a00afc29efab2312fa000179647695205097b6f",
+ "static": {
+  "k_i": 390.28176580287004,
+  "l0": 21.493963433112977,
+  "q_split": 85.4384556634979,
+  "scale": 25.423126077695315
+ },
+ "violations": 0
+}

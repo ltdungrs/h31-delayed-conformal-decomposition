@@ -1,0 +1,30 @@
+beijing      L1_bc_at_fixed         D=-0.0556 CI95=[-0.0723,-0.0368] p=0.0001 p_holm=0.0027 win=0.05
+beijing      L2_grhat_vs_fixed      D=-0.0019 CI95=[-0.0044,+0.0006] p=0.1240 p_holm=0.2480 win=0.39
+beijing      L2_grhat_vs_gdelay     D=-0.0045 CI95=[-0.0069,-0.0016] p=0.0023 p_holm=0.0138 win=0.23
+beijing      L3_faci_vs_fixed       D=+0.0257 CI95=[+0.0097,+0.0390] p=0.0014 p_holm=0.0098 win=0.94
+beijing      INT_grhat_on_bc        D=-0.0020 CI95=[-0.0038,-0.0000] p=0.0392 p_holm=0.1176 win=0.31
+beijing      DELTA_vs_bc_faci       D=-0.0274 CI95=[-0.0406,-0.0113] p=0.0009 p_holm=0.0072 win=0.04
+beijing      DELTA_vs_acmcp         D=+0.4250 CI95=[+0.3159,+0.5118] p=0.0001 p_holm=0.0027 win=0.95
+beijing      DELTA_vs_kt            D=-0.0715 CI95=[-0.1173,-0.0181] p=0.0042 p_holm=0.0210 win=0.08
+beijing      DELTA_vs_upocp         D=-0.0907 CI95=[-0.1229,-0.0523] p=0.0001 p_holm=0.0027 win=0.00
+quant        L1_bc_at_fixed         D=+0.1061 CI95=[+0.0890,+0.1242] p=0.0001 p_holm=0.0027 win=0.87
+quant        L2_grhat_vs_fixed      D=-0.0191 CI95=[-0.0245,-0.0130] p=0.0001 p_holm=0.0027 win=0.05
+quant        L2_grhat_vs_gdelay     D=-0.0076 CI95=[-0.0102,-0.0049] p=0.0001 p_holm=0.0027 win=0.09
+quant        L3_faci_vs_fixed       D=+0.0251 CI95=[+0.0210,+0.0292] p=0.0001 p_holm=0.0027 win=0.95
+quant        INT_grhat_on_bc        D=-0.0075 CI95=[-0.0110,-0.0034] p=0.0008 p_holm=0.0072 win=0.14
+quant        DELTA_vs_bc_faci       D=-0.0219 CI95=[-0.0265,-0.0165] p=0.0001 p_holm=0.0027 win=0.09
+quant        DELTA_vs_acmcp         D=+0.6579 CI95=[+0.5738,+0.7247] p=0.0001 p_holm=0.0027 win=0.80
+quant        DELTA_vs_kt            D=+0.1141 CI95=[+0.0908,+0.1411] p=0.0001 p_holm=0.0027 win=0.89
+quant        DELTA_vs_upocp         D=+0.1455 CI95=[+0.1241,+0.1681] p=0.0001 p_holm=0.0027 win=0.97
+senseurcity  L1_bc_at_fixed         D=+0.1702 CI95=[+0.1498,+0.1947] p=0.0001 p_holm=0.0027 win=0.94
+senseurcity  L2_grhat_vs_fixed      D=-0.0230 CI95=[-0.0403,-0.0017] p=0.0186 p_holm=0.0744 win=0.16
+senseurcity  L2_grhat_vs_gdelay     D=-0.0104 CI95=[-0.0142,-0.0058] p=0.0001 p_holm=0.0027 win=0.19
+senseurcity  L3_faci_vs_fixed       D=+0.0475 CI95=[+0.0358,+0.0557] p=0.0001 p_holm=0.0027 win=0.95
+senseurcity  INT_grhat_on_bc        D=+0.0006 CI95=[-0.0046,+0.0052] p=0.8153 p_holm=0.8153 win=0.29
+senseurcity  DELTA_vs_bc_faci       D=-0.0238 CI95=[-0.0296,-0.0157] p=0.0001 p_holm=0.0027 win=0.02
+senseurcity  DELTA_vs_acmcp         D=+0.6771 CI95=[+0.5339,+0.7815] p=0.0001 p_holm=0.0027 win=0.79
+senseurcity  DELTA_vs_kt            D=+0.1790 CI95=[+0.1399,+0.2319] p=0.0001 p_holm=0.0027 win=0.95
+senseurcity  DELTA_vs_upocp         D=+0.2005 CI95=[+0.1654,+0.2405] p=0.0001 p_holm=0.0027 win=0.98
+coverage_valid beijing: aci_fixed=True, aci_gdelay=True, aci_grhat=True, acmcp_approx=True, bc_aci_fixed=True, bc_aci_gdelay=True, bc_aci_grhat=True, bc_faci=False, faci=False, kt=False, split_cp=False, upocp=False
+coverage_valid quant: aci_fixed=True, aci_gdelay=True, aci_grhat=True, acmcp_approx=False, bc_aci_fixed=True, bc_aci_gdelay=True, bc_aci_grhat=True, bc_faci=True, faci=True, kt=False, split_cp=False, upocp=False
+coverage_valid senseurcity: aci_fixed=False, aci_gdelay=False, aci_grhat=False, acmcp_approx=True, bc_aci_fixed=False, bc_aci_gdelay=True, bc_aci_grhat=True, bc_faci=True, faci=True, kt=False, split_cp=False, upocp=False

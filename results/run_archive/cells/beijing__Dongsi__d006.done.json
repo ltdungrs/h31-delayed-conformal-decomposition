@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Dongsi__d006",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 29929,
+ "n_rows": 1020,
+ "n_steps": 17463,
+ "nonfinite_rows": 0,
+ "scored_hours": 11442,
+ "seconds": 9.672355599992443,
+ "sha256": "3f58d5aa1f04b9baee57977e54b5ee102f5a86642fc3b1a49215d904a82a0e92",
+ "static": {
+  "k_i": 488.6287637227924,
+  "l0": 17.111830805342283,
+  "q_split": 81.09714827787946,
+  "scale": 25.125949307494437
+ },
+ "violations": 0
+}

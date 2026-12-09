@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/iYoycQnPMkVyH/WawY+kxEc/CY4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2202.07282&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-08T14:38:26Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2202.07282" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2202.07282v1</id>
+    <title>Adaptive Conformal Predictions for Time Series</title>
+    <updated>2022-02-15T09:57:01Z</updated>
+    <link href="https://arxiv.org/abs/2202.07282v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.07282v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Uncertainty quantification of predictive models is crucial in decision-making problems. Conformal prediction is a general and theoretically sound answer. However, it requires exchangeable data, excluding time series. While recent works tackled this issue, we argue that Adaptive Conformal Inference (ACI, Gibbs and Cand{è}s, 2021), developed for distribution-shift time series, is a good procedure for time series with general dependency. We theoretically analyse the impact of the learning rate on its efficiency in the exchangeable and auto-regressive case. We propose a parameter-free method, AgACI, that adaptively builds upon ACI based on online expert aggregation. We lead extensive fair simulations against competing methods that advocate for ACI's use in time series. We conduct a real case study: electricity price forecasting. The proposed aggregation algorithm provides efficient prediction intervals for day-ahead forecasting. All the code and data to reproduce the experiments is made available.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-15T09:57:01Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Margaux Zaffran</name>
+      <arxiv:affiliation>EDF R&amp;D, CRISAM, CMAP, PARIETAL</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Aymeric Dieuleveut</name>
+      <arxiv:affiliation>CMAP</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Olivier Féron</name>
+      <arxiv:affiliation>EDF R&amp;D, FiME Lab</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yannig Goude</name>
+      <arxiv:affiliation>EDF R&amp;D</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Julie Josse</name>
+      <arxiv:affiliation>CRISAM, IDESP</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

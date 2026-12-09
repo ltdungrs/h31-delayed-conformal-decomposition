@@ -1,0 +1,8 @@
+﻿PASS  P1 smoke test: C:\h31\work\smoke\smoke_report.json
+PASS  P2 data sha256 + md5: C:\h31\data\fetch_report.json
+PASS  P3 node lock match: {'beijing': 12, 'senseurcity': 22, 'quant': 19}
+PASS  P0 prereg hash: c8d3815d46ef95ee35aaaf17cced2467db603de3f584835c1e0158867b2de144
+PASS  P4a pilot cells finite, timing violations 0: 5 cells
+PASS  P4b determinism (pilot cell recomputed): beijing__Aotizhongxin__d001
+PASS  P5 projected wall time <= 48 h: median 12.2 us/method-step, 8.045e+07 method-steps, 4 workers, x1.5 -> 0.1 h
+PILOT PASS - send pilot_report.json and wait for the GO message

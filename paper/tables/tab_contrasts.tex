@@ -1,0 +1,43 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{The 27 confirmatory contrasts (PREREG\_O1 \S3). $D$ = mean over (node, delay) cells of normIS(baseline) $-$ normIS(challenger); $D>0$ means the challenger has the lower interval score. Basic 95\,\% calendar-block bootstrap interval ($B=10\,000$), per contrast and not adjusted for multiplicity, so an interval can exclude 0 while $p_\mathrm{Holm}\ge 0.05$; $p_\mathrm{Holm}$ over all 27 contrasts; the smallest attainable values are $p=0.0001$ and $p_\mathrm{Holm}=0.0027$. Win: fraction of cells in which the challenger has the lower summed interval score. Bold: $p_\mathrm{Holm}<0.05$. The three \texttt{DELTA\_vs\_acmcp/kt/upocp} baselines are the approximation and delay adaptations described in Section~\ref{sec:methods}.}
+\label{tab:contrasts}
+\begin{tabular}{llrrrr}
+\toprule
+Contrast & baseline $\rightarrow$ challenger & $D$ & 95\,\% CI & $p_\mathrm{Holm}$ & Win\\
+\midrule
+\multicolumn{6}{l}{\textit{Beijing}}\\
+\texttt{L1\_\allowbreak{}bc\_\allowbreak{}at\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}fixed} & $-$0.0556 & [$-$0.0723, $-$0.0368] & \textbf{0.0027} & 0.05\\
+\texttt{L2\_\allowbreak{}grhat\_\allowbreak{}vs\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{aci\_\allowbreak{}grhat} & $-$0.0019 & [$-$0.0044, +0.0006] & 0.2480 & 0.39\\
+\texttt{L2\_\allowbreak{}grhat\_\allowbreak{}vs\_\allowbreak{}gdelay} & \texttt{aci\_\allowbreak{}gdelay}\,$\rightarrow$\,\texttt{aci\_\allowbreak{}grhat} & $-$0.0045 & [$-$0.0069, $-$0.0016] & \textbf{0.0138} & 0.23\\
+\texttt{L3\_\allowbreak{}faci\_\allowbreak{}vs\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{faci} & +0.0257 & [+0.0097, +0.0390] & \textbf{0.0098} & 0.94\\
+\texttt{INT\_\allowbreak{}grhat\_\allowbreak{}on\_\allowbreak{}bc} & \texttt{bc\_\allowbreak{}aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & $-$0.0020 & [$-$0.0038, $-$0.0000] & 0.1176 & 0.31\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}bc\_\allowbreak{}faci} & \texttt{bc\_\allowbreak{}faci}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & $-$0.0274 & [$-$0.0406, $-$0.0113] & \textbf{0.0072} & 0.04\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}acmcp} & \texttt{acmcp\_\allowbreak{}approx}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.4250 & [+0.3159, +0.5118] & \textbf{0.0027} & 0.95\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}kt} & \texttt{kt}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & $-$0.0715 & [$-$0.1173, $-$0.0181] & \textbf{0.0210} & 0.08\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}upocp} & \texttt{upocp}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & $-$0.0907 & [$-$0.1229, $-$0.0523] & \textbf{0.0027} & 0.00\\
+\midrule
+\multicolumn{6}{l}{\textit{QUANT}}\\
+\texttt{L1\_\allowbreak{}bc\_\allowbreak{}at\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}fixed} & +0.1061 & [+0.0890, +0.1242] & \textbf{0.0027} & 0.87\\
+\texttt{L2\_\allowbreak{}grhat\_\allowbreak{}vs\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{aci\_\allowbreak{}grhat} & $-$0.0191 & [$-$0.0245, $-$0.0130] & \textbf{0.0027} & 0.05\\
+\texttt{L2\_\allowbreak{}grhat\_\allowbreak{}vs\_\allowbreak{}gdelay} & \texttt{aci\_\allowbreak{}gdelay}\,$\rightarrow$\,\texttt{aci\_\allowbreak{}grhat} & $-$0.0076 & [$-$0.0102, $-$0.0049] & \textbf{0.0027} & 0.09\\
+\texttt{L3\_\allowbreak{}faci\_\allowbreak{}vs\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{faci} & +0.0251 & [+0.0210, +0.0292] & \textbf{0.0027} & 0.95\\
+\texttt{INT\_\allowbreak{}grhat\_\allowbreak{}on\_\allowbreak{}bc} & \texttt{bc\_\allowbreak{}aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & $-$0.0075 & [$-$0.0110, $-$0.0034] & \textbf{0.0072} & 0.14\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}bc\_\allowbreak{}faci} & \texttt{bc\_\allowbreak{}faci}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & $-$0.0219 & [$-$0.0265, $-$0.0165] & \textbf{0.0027} & 0.09\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}acmcp} & \texttt{acmcp\_\allowbreak{}approx}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.6579 & [+0.5738, +0.7247] & \textbf{0.0027} & 0.80\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}kt} & \texttt{kt}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.1141 & [+0.0908, +0.1411] & \textbf{0.0027} & 0.89\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}upocp} & \texttt{upocp}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.1455 & [+0.1241, +0.1681] & \textbf{0.0027} & 0.97\\
+\midrule
+\multicolumn{6}{l}{\textit{SensEURCity}}\\
+\texttt{L1\_\allowbreak{}bc\_\allowbreak{}at\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}fixed} & +0.1702 & [+0.1498, +0.1947] & \textbf{0.0027} & 0.94\\
+\texttt{L2\_\allowbreak{}grhat\_\allowbreak{}vs\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{aci\_\allowbreak{}grhat} & $-$0.0230 & [$-$0.0403, $-$0.0017] & 0.0744 & 0.16\\
+\texttt{L2\_\allowbreak{}grhat\_\allowbreak{}vs\_\allowbreak{}gdelay} & \texttt{aci\_\allowbreak{}gdelay}\,$\rightarrow$\,\texttt{aci\_\allowbreak{}grhat} & $-$0.0104 & [$-$0.0142, $-$0.0058] & \textbf{0.0027} & 0.19\\
+\texttt{L3\_\allowbreak{}faci\_\allowbreak{}vs\_\allowbreak{}fixed} & \texttt{aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{faci} & +0.0475 & [+0.0358, +0.0557] & \textbf{0.0027} & 0.95\\
+\texttt{INT\_\allowbreak{}grhat\_\allowbreak{}on\_\allowbreak{}bc} & \texttt{bc\_\allowbreak{}aci\_\allowbreak{}fixed}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.0006 & [$-$0.0046, +0.0052] & 0.8153 & 0.29\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}bc\_\allowbreak{}faci} & \texttt{bc\_\allowbreak{}faci}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & $-$0.0238 & [$-$0.0296, $-$0.0157] & \textbf{0.0027} & 0.02\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}acmcp} & \texttt{acmcp\_\allowbreak{}approx}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.6771 & [+0.5339, +0.7815] & \textbf{0.0027} & 0.79\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}kt} & \texttt{kt}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.1790 & [+0.1399, +0.2319] & \textbf{0.0027} & 0.95\\
+\texttt{DELTA\_\allowbreak{}vs\_\allowbreak{}upocp} & \texttt{upocp}\,$\rightarrow$\,\texttt{bc\_\allowbreak{}aci\_\allowbreak{}grhat} & +0.2005 & [+0.1654, +0.2405] & \textbf{0.0027} & 0.98\\
+\bottomrule
+\end{tabular}
+\end{table}

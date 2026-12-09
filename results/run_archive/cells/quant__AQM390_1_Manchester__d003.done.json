@@ -1,0 +1,31 @@
+{
+ "cell": "quant__AQM390_1_Manchester__d003",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 12562,
+ "n_rows": 408,
+ "n_steps": 8164,
+ "nonfinite_rows": 0,
+ "scored_hours": 5426,
+ "seconds": 4.774361300020246,
+ "sha256": "e78b15830f78eba67a7167bf9c28bf7ecbd7ab8c448302a2e8bd87143a6d370b",
+ "static": {
+  "k_i": 19.23732125884299,
+  "l0": 3.9752550775282343,
+  "q_split": 7.917607385613237,
+  "scale": 3.817632832462122
+ },
+ "violations": 0
+}

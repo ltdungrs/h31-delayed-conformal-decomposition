@@ -1,0 +1,31 @@
+{
+ "cell": "quant__Zep188_1_Manchester__d001",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 22996,
+ "n_rows": 684,
+ "n_steps": 13836,
+ "nonfinite_rows": 0,
+ "scored_hours": 9194,
+ "seconds": 7.511155199987115,
+ "sha256": "b794437158ba77c036abb431b48a01febf81de27aa0107475badc2a7a673bd95",
+ "static": {
+  "k_i": 75.44551550953473,
+  "l0": 3.54760380016787,
+  "q_split": 16.47006835836064,
+  "scale": 7.511551694967673
+ },
+ "violations": 0
+}

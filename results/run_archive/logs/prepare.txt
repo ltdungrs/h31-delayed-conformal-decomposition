@@ -1,0 +1,3 @@
+﻿PASS beijing: 12 nodes, scoreable hours == lock for all 84 (node, delay), 23 s
+PASS senseurcity: 22 nodes, scoreable hours == lock for all 154 (node, delay), 106 s
+PASS quant: 19 nodes, scoreable hours == lock for all 133 (node, delay), 12 s

@@ -1,0 +1,70 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "PASS": true,
+   "check": "S1 kit files unchanged (KIT_SHA256SUMS.txt)",
+   "detail": []
+  },
+  {
+   "PASS": true,
+   "check": "S2 PREREG_O1.txt hash",
+   "detail": "c8d3815d46ef95ee35aaaf17cced2467db603de3f584835c1e0158867b2de144"
+  },
+  {
+   "PASS": true,
+   "check": "S3 data files verified",
+   "detail": []
+  },
+  {
+   "PASS": true,
+   "check": "S4 node lock matched for every dataset",
+   "detail": {
+    "beijing": 12,
+    "quant": 19,
+    "senseurcity": 22
+   }
+  },
+  {
+   "PASS": true,
+   "check": "S5 every cell done, CSV hash == marker",
+   "detail": "371/371 done; missing []"
+  },
+  {
+   "PASS": true,
+   "check": "S6 12 methods per cell",
+   "detail": []
+  },
+  {
+   "PASS": true,
+   "check": "S7 scored hours == locked scoreable test hours, every (cell, method)",
+   "detail": []
+  },
+  {
+   "PASS": true,
+   "check": "S8 non-finite rows 0 and information-timing violations 0",
+   "detail": {
+    "nonfinite": 0,
+    "violations": 0
+   }
+  },
+  {
+   "PASS": true,
+   "check": "S9 determinism: 3 sampled cells recomputed byte-identical",
+   "detail": [
+    [
+     "quant__AQY875_2_York__d012",
+     true
+    ],
+    [
+     "senseurcity__Antwerp_4043AE__d168",
+     true
+    ],
+    [
+     "quant__Ari063_1_Manchester__d168",
+     true
+    ]
+   ]
+  }
+ ]
+}

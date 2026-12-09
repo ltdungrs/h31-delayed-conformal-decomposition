@@ -1,0 +1,5 @@
+﻿PASS  beijing_uci501.zip  sha256=b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4
+PASS  senseurcity_data_v03.zip  sha256=a813c1359dedf9815c52de9e90a79b7faa570013946ef498a6a8d3f62cd01977
+PASS  quant/QUANT_SensorSystems_hourly.csv  sha256=a8fa398aacd7bb5c5c320df6675a8dccb146d4e44d0c6f392b4d5acf76fc4d1f
+PASS  quant/QUANT_Reference_hourly.csv  sha256=079a686e4c01193415429bf7a6fde22b6911014af308200d8c2068fac7390585
+ALL PASS

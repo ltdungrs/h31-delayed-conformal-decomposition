@@ -1,0 +1,10 @@
+﻿PASS  S1 kit files unchanged (KIT_SHA256SUMS.txt): []
+PASS  S2 PREREG_O1.txt hash: c8d3815d46ef95ee35aaaf17cced2467db603de3f584835c1e0158867b2de144
+PASS  S3 data files verified: []
+PASS  S4 node lock matched for every dataset: {'beijing': 12, 'senseurcity': 22, 'quant': 19}
+PASS  S5 every cell done, CSV hash == marker: 371/371 done; missing []
+PASS  S6 12 methods per cell: []
+PASS  S7 scored hours == locked scoreable test hours, every (cell, method): []
+PASS  S8 non-finite rows 0 and information-timing violations 0: {'nonfinite': 0, 'violations': 0}
+PASS  S9 determinism: 3 sampled cells recomputed byte-identical: [('quant__AQY875_2_York__d012', True), ('senseurcity__Antwerp_4043AE__d168', True), ('quant__Ari063_1_Manchester__d168', True)]
+SELF-CHECK ALL PASS

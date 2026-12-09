@@ -1,0 +1,6 @@
+AUTHORS Dung Le Trung | Dat Lam Quoc | Truong Nguyen Xuan | Quang Le Nhut Thanh | Trung Lam Van | Loi Truong Nguyen Thang ; corresponding=Dung Le Trung
+placeholders resolved: 114 uses, 96 distinct keys; cited keys 20/20 in bib; uncited bib keys: []
+trace table: out/trace_numbers.tsv (96 rows)
+abstract words: 281
+PDF pages: 12; undefined refs/cites: 0; overfull hboxes: 0 (max 0 pt); bibtex warnings: 0
+written submission_H31_round1.md, submission_H31_round1.pdf, build/main.tex

@@ -1,0 +1,52 @@
+{
+ "all_pass": true,
+ "gates": [
+  {
+   "PASS": true,
+   "detail": "C:\\h31\\work\\smoke\\smoke_report.json",
+   "gate": "P1 smoke test"
+  },
+  {
+   "PASS": true,
+   "detail": "C:\\h31\\data\\fetch_report.json",
+   "gate": "P2 data sha256 + md5"
+  },
+  {
+   "PASS": true,
+   "detail": {
+    "beijing": 12,
+    "quant": 19,
+    "senseurcity": 22
+   },
+   "gate": "P3 node lock match"
+  },
+  {
+   "PASS": true,
+   "detail": "c8d3815d46ef95ee35aaaf17cced2467db603de3f584835c1e0158867b2de144",
+   "gate": "P0 prereg hash"
+  },
+  {
+   "PASS": true,
+   "detail": "5 cells",
+   "gate": "P4a pilot cells finite, timing violations 0"
+  },
+  {
+   "PASS": true,
+   "detail": "beijing__Aotizhongxin__d001",
+   "gate": "P4b determinism (pilot cell recomputed)"
+  },
+  {
+   "PASS": true,
+   "detail": "median 12.2 us/method-step, 8.045e+07 method-steps, 4 workers, x1.5 -> 0.1 h",
+   "gate": "P5 projected wall time <= 48 h"
+  }
+ ],
+ "pilot_cells": [
+  "beijing__Aotizhongxin__d001",
+  "beijing__Aotizhongxin__d048",
+  "senseurcity__Antwerp_4043A7__d001",
+  "senseurcity__Antwerp_4043A7__d168",
+  "quant__AP1_1_Manchester__d168"
+ ],
+ "projected_wall_h": 0.10214274053101259
+}

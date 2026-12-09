@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/UTRGIdeqXSUp99/opZ2RXV4SXKA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2602.03168&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-08T15:29:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2602.03168" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.03168v2</id>
+    <title>Online Conformal Prediction via Universal Portfolio Algorithms</title>
+    <updated>2026-11-05T08:39:46Z</updated>
+    <link href="https://arxiv.org/abs/2602.03168v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.03168v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Online conformal prediction (OCP) seeks prediction intervals that achieve long-run $1-α$ coverage for arbitrary (possibly adversarial) data streams, while remaining as informative as possible. Existing OCP methods often require manual learning-rate tuning to work well, and may also require algorithm-specific analyses. Here, we develop a general regret-to-coverage theory for interval-valued OCP based on the $(1-α)$-pinball loss. Our first contribution is to identify \emph{linearized regret} as a key notion, showing that controlling it implies coverage bounds for any online algorithm. This relies on a black-box reduction that depends only on the Fenchel conjugate of an upper bound on the linearized regret. Building on this theory, we propose UP-OCP, a parameter-free method for OCP, via a reduction to a two-asset portfolio selection problem, leveraging universal portfolio algorithms. We show strong finite-time bounds on the miscoverage of UP-OCP, even for polynomially growing predictions. Extensive experiments support that UP-OCP delivers consistently better size/coverage trade-offs than prior online conformal baselines.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-03T06:34:31Z</published>
+    <arxiv:comment>Fix the convention for negative radii</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Tuo Liu</name>
+    </author>
+    <author>
+      <name>Edgar Dobriban</name>
+    </author>
+    <author>
+      <name>Francesco Orabona</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Guanyuan__d003",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 30399,
+ "n_rows": 1020,
+ "n_steps": 18182,
+ "nonfinite_rows": 0,
+ "scored_hours": 11962,
+ "seconds": 10.127117099997122,
+ "sha256": "4f4fab8b0647568310519f0b0d16ea04fe1e8b2c1958c49092c71c97964ef988",
+ "static": {
+  "k_i": 408.98449296526013,
+  "l0": 18.07727152569764,
+  "q_split": 49.45807642668973,
+  "scale": 13.492499776360177
+ },
+ "violations": 0
+}

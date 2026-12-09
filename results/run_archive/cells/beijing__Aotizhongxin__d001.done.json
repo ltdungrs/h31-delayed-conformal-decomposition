@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Aotizhongxin__d001",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 30042,
+ "n_rows": 1008,
+ "n_steps": 17387,
+ "nonfinite_rows": 0,
+ "scored_hours": 11741,
+ "seconds": 8.70683929999359,
+ "sha256": "f9d9c939cec1d77a39911e8290c00bb361acddfe37a2e8bbfe28a92c582278af",
+ "static": {
+  "k_i": 462.6822267794647,
+  "l0": 16.623491093192552,
+  "q_split": 22.109148572489175,
+  "scale": 5.862566775508121
+ },
+ "violations": 0
+}

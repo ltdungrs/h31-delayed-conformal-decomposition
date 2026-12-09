@@ -1,0 +1,722 @@
+{
+ "EXPL.acmcp_approx.n_valid": {
+  "source": "coverage-valid datasets",
+  "value": "2"
+ },
+ "EXPL.bc_faci.n_valid": {
+  "source": "coverage-valid datasets",
+  "value": "2"
+ },
+ "EXPL.beijing.aci_fixed.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9009"
+ },
+ "EXPL.beijing.aci_fixed.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8988"
+ },
+ "EXPL.beijing.aci_fixed.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9699"
+ },
+ "EXPL.beijing.aci_fixed.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0653"
+ },
+ "EXPL.beijing.aci_gdelay.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9009"
+ },
+ "EXPL.beijing.aci_gdelay.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8988"
+ },
+ "EXPL.beijing.aci_gdelay.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9673"
+ },
+ "EXPL.beijing.aci_gdelay.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0636"
+ },
+ "EXPL.beijing.aci_grhat.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9011"
+ },
+ "EXPL.beijing.aci_grhat.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8979"
+ },
+ "EXPL.beijing.aci_grhat.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9718"
+ },
+ "EXPL.beijing.aci_grhat.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0665"
+ },
+ "EXPL.beijing.acmcp_approx.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9040"
+ },
+ "EXPL.beijing.acmcp_approx.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8977"
+ },
+ "EXPL.beijing.acmcp_approx.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.4525"
+ },
+ "EXPL.beijing.acmcp_approx.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0452"
+ },
+ "EXPL.beijing.bc_aci_fixed.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9010"
+ },
+ "EXPL.beijing.bc_aci_fixed.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8985"
+ },
+ "EXPL.beijing.bc_aci_fixed.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.0255"
+ },
+ "EXPL.beijing.bc_aci_fixed.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0646"
+ },
+ "EXPL.beijing.bc_aci_gdelay.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9010"
+ },
+ "EXPL.beijing.bc_aci_gdelay.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8985"
+ },
+ "EXPL.beijing.bc_aci_gdelay.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.0245"
+ },
+ "EXPL.beijing.bc_aci_gdelay.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0632"
+ },
+ "EXPL.beijing.bc_aci_grhat.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9014"
+ },
+ "EXPL.beijing.bc_aci_grhat.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8985"
+ },
+ "EXPL.beijing.bc_aci_grhat.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.0275"
+ },
+ "EXPL.beijing.bc_aci_grhat.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0656"
+ },
+ "EXPL.beijing.bc_faci.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9011"
+ },
+ "EXPL.beijing.bc_faci.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8874"
+ },
+ "EXPL.beijing.bc_faci.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.0001"
+ },
+ "EXPL.beijing.bc_faci.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0561"
+ },
+ "EXPL.beijing.best_valid": {
+  "source": "lowest mean normIS among coverage-valid arms",
+  "value": "aci_gdelay"
+ },
+ "EXPL.beijing.best_valid_normIS": {
+  "source": "its mean normIS",
+  "value": "0.9673"
+ },
+ "EXPL.beijing.delta_rank": {
+  "source": "rank of bc_aci_grhat among coverage-valid arms",
+  "value": "6/7"
+ },
+ "EXPL.beijing.faci.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9012"
+ },
+ "EXPL.beijing.faci.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8880"
+ },
+ "EXPL.beijing.faci.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9442"
+ },
+ "EXPL.beijing.faci.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0565"
+ },
+ "EXPL.beijing.kt.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8939"
+ },
+ "EXPL.beijing.kt.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8424"
+ },
+ "EXPL.beijing.kt.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9560"
+ },
+ "EXPL.beijing.kt.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0783"
+ },
+ "EXPL.beijing.n_valid": {
+  "source": "coverage_valid count",
+  "value": "7"
+ },
+ "EXPL.beijing.split_cp.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9125"
+ },
+ "EXPL.beijing.split_cp.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8968"
+ },
+ "EXPL.beijing.split_cp.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.0000"
+ },
+ "EXPL.beijing.split_cp.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0845"
+ },
+ "EXPL.beijing.upocp.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8938"
+ },
+ "EXPL.beijing.upocp.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8601"
+ },
+ "EXPL.beijing.upocp.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9368"
+ },
+ "EXPL.beijing.upocp.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0510"
+ },
+ "EXPL.beijing.worst_arm": {
+  "source": "highest mean normIS",
+  "value": "acmcp_approx"
+ },
+ "EXPL.faci.n_valid": {
+  "source": "coverage-valid datasets",
+  "value": "2"
+ },
+ "EXPL.gdelay_gamma.d1": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.01"
+ },
+ "EXPL.gdelay_gamma.d12": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.00102"
+ },
+ "EXPL.gdelay_gamma.d168": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.001"
+ },
+ "EXPL.gdelay_gamma.d2": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.005556"
+ },
+ "EXPL.gdelay_gamma.d24": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.001"
+ },
+ "EXPL.gdelay_gamma.d3": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.003846"
+ },
+ "EXPL.gdelay_gamma.d48": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.001"
+ },
+ "EXPL.gdelay_gamma.d6": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.002"
+ },
+ "EXPL.gdelay_gamma.d72": {
+  "source": "clip(0.05/(1+4*d), 0.001, 0.1)",
+  "value": "0.001"
+ },
+ "EXPL.kt.n_valid": {
+  "source": "coverage-valid datasets",
+  "value": "0"
+ },
+ "EXPL.n_valid_all3": {
+  "source": "count",
+  "value": "2"
+ },
+ "EXPL.quant.aci_fixed.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9061"
+ },
+ "EXPL.quant.aci_fixed.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.9000"
+ },
+ "EXPL.quant.aci_fixed.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.8255"
+ },
+ "EXPL.quant.aci_fixed.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0514"
+ },
+ "EXPL.quant.aci_gdelay.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9061"
+ },
+ "EXPL.quant.aci_gdelay.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.9002"
+ },
+ "EXPL.quant.aci_gdelay.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.8370"
+ },
+ "EXPL.quant.aci_gdelay.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0603"
+ },
+ "EXPL.quant.aci_grhat.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9061"
+ },
+ "EXPL.quant.aci_grhat.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8998"
+ },
+ "EXPL.quant.aci_grhat.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.8446"
+ },
+ "EXPL.quant.aci_grhat.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0647"
+ },
+ "EXPL.quant.acmcp_approx.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9107"
+ },
+ "EXPL.quant.acmcp_approx.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8935"
+ },
+ "EXPL.quant.acmcp_approx.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.3849"
+ },
+ "EXPL.quant.acmcp_approx.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0562"
+ },
+ "EXPL.quant.bc_aci_fixed.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9023"
+ },
+ "EXPL.quant.bc_aci_fixed.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8999"
+ },
+ "EXPL.quant.bc_aci_fixed.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7194"
+ },
+ "EXPL.quant.bc_aci_fixed.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0471"
+ },
+ "EXPL.quant.bc_aci_gdelay.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9023"
+ },
+ "EXPL.quant.bc_aci_gdelay.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8997"
+ },
+ "EXPL.quant.bc_aci_gdelay.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7240"
+ },
+ "EXPL.quant.bc_aci_gdelay.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0534"
+ },
+ "EXPL.quant.bc_aci_grhat.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9024"
+ },
+ "EXPL.quant.bc_aci_grhat.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8992"
+ },
+ "EXPL.quant.bc_aci_grhat.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7270"
+ },
+ "EXPL.quant.bc_aci_grhat.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0557"
+ },
+ "EXPL.quant.bc_faci.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9061"
+ },
+ "EXPL.quant.bc_faci.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8976"
+ },
+ "EXPL.quant.bc_faci.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7051"
+ },
+ "EXPL.quant.bc_faci.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0465"
+ },
+ "EXPL.quant.best_valid": {
+  "source": "lowest mean normIS among coverage-valid arms",
+  "value": "bc_faci"
+ },
+ "EXPL.quant.best_valid_normIS": {
+  "source": "its mean normIS",
+  "value": "0.7051"
+ },
+ "EXPL.quant.delta_rank": {
+  "source": "rank of bc_aci_grhat among coverage-valid arms",
+  "value": "4/8"
+ },
+ "EXPL.quant.faci.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9052"
+ },
+ "EXPL.quant.faci.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.9011"
+ },
+ "EXPL.quant.faci.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.8004"
+ },
+ "EXPL.quant.faci.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0510"
+ },
+ "EXPL.quant.kt.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8933"
+ },
+ "EXPL.quant.kt.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.7795"
+ },
+ "EXPL.quant.kt.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.8411"
+ },
+ "EXPL.quant.kt.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0741"
+ },
+ "EXPL.quant.n_valid": {
+  "source": "coverage_valid count",
+  "value": "8"
+ },
+ "EXPL.quant.split_cp.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8229"
+ },
+ "EXPL.quant.split_cp.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8229"
+ },
+ "EXPL.quant.split_cp.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.0000"
+ },
+ "EXPL.quant.split_cp.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.1658"
+ },
+ "EXPL.quant.upocp.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8905"
+ },
+ "EXPL.quant.upocp.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8087"
+ },
+ "EXPL.quant.upocp.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.8725"
+ },
+ "EXPL.quant.upocp.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0494"
+ },
+ "EXPL.quant.worst_arm": {
+  "source": "highest mean normIS",
+  "value": "acmcp_approx"
+ },
+ "EXPL.senseurcity.aci_fixed.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9144"
+ },
+ "EXPL.senseurcity.aci_fixed.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8997"
+ },
+ "EXPL.senseurcity.aci_fixed.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9162"
+ },
+ "EXPL.senseurcity.aci_fixed.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0547"
+ },
+ "EXPL.senseurcity.aci_gdelay.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9103"
+ },
+ "EXPL.senseurcity.aci_gdelay.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.9013"
+ },
+ "EXPL.senseurcity.aci_gdelay.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9288"
+ },
+ "EXPL.senseurcity.aci_gdelay.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0654"
+ },
+ "EXPL.senseurcity.aci_grhat.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9103"
+ },
+ "EXPL.senseurcity.aci_grhat.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.9047"
+ },
+ "EXPL.senseurcity.aci_grhat.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9392"
+ },
+ "EXPL.senseurcity.aci_grhat.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0701"
+ },
+ "EXPL.senseurcity.acmcp_approx.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9050"
+ },
+ "EXPL.senseurcity.acmcp_approx.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8985"
+ },
+ "EXPL.senseurcity.acmcp_approx.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.4225"
+ },
+ "EXPL.senseurcity.acmcp_approx.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0591"
+ },
+ "EXPL.senseurcity.bc_aci_fixed.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9119"
+ },
+ "EXPL.senseurcity.bc_aci_fixed.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8993"
+ },
+ "EXPL.senseurcity.bc_aci_fixed.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7460"
+ },
+ "EXPL.senseurcity.bc_aci_fixed.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0478"
+ },
+ "EXPL.senseurcity.bc_aci_gdelay.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9071"
+ },
+ "EXPL.senseurcity.bc_aci_gdelay.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8986"
+ },
+ "EXPL.senseurcity.bc_aci_gdelay.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7431"
+ },
+ "EXPL.senseurcity.bc_aci_gdelay.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0557"
+ },
+ "EXPL.senseurcity.bc_aci_grhat.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9071"
+ },
+ "EXPL.senseurcity.bc_aci_grhat.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8999"
+ },
+ "EXPL.senseurcity.bc_aci_grhat.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7454"
+ },
+ "EXPL.senseurcity.bc_aci_grhat.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0585"
+ },
+ "EXPL.senseurcity.bc_faci.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9059"
+ },
+ "EXPL.senseurcity.bc_faci.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8908"
+ },
+ "EXPL.senseurcity.bc_faci.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.7217"
+ },
+ "EXPL.senseurcity.bc_faci.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0485"
+ },
+ "EXPL.senseurcity.best_valid": {
+  "source": "lowest mean normIS among coverage-valid arms",
+  "value": "bc_faci"
+ },
+ "EXPL.senseurcity.best_valid_normIS": {
+  "source": "its mean normIS",
+  "value": "0.7217"
+ },
+ "EXPL.senseurcity.delta_rank": {
+  "source": "rank of bc_aci_grhat among coverage-valid arms",
+  "value": "3/5"
+ },
+ "EXPL.senseurcity.faci.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.9064"
+ },
+ "EXPL.senseurcity.faci.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.9002"
+ },
+ "EXPL.senseurcity.faci.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.8687"
+ },
+ "EXPL.senseurcity.faci.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0550"
+ },
+ "EXPL.senseurcity.kt.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8907"
+ },
+ "EXPL.senseurcity.kt.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.7296"
+ },
+ "EXPL.senseurcity.kt.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9244"
+ },
+ "EXPL.senseurcity.kt.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0855"
+ },
+ "EXPL.senseurcity.n_valid": {
+  "source": "coverage_valid count",
+  "value": "5"
+ },
+ "EXPL.senseurcity.split_cp.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8393"
+ },
+ "EXPL.senseurcity.split_cp.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.8393"
+ },
+ "EXPL.senseurcity.split_cp.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "1.0000"
+ },
+ "EXPL.senseurcity.split_cp.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.1088"
+ },
+ "EXPL.senseurcity.upocp.cov_max": {
+  "source": "max over delays of pooled coverage",
+  "value": "0.8881"
+ },
+ "EXPL.senseurcity.upocp.cov_min": {
+  "source": "min over delays of pooled coverage",
+  "value": "0.7914"
+ },
+ "EXPL.senseurcity.upocp.mean_normIS": {
+  "source": "mean over delays of per_method norm_is",
+  "value": "0.9459"
+ },
+ "EXPL.senseurcity.upocp.roll": {
+  "source": "mean over delays of rolling 168 h block coverage error",
+  "value": "0.0556"
+ },
+ "EXPL.senseurcity.worst_arm": {
+  "source": "highest mean normIS",
+  "value": "acmcp_approx"
+ },
+ "EXPL.split_cp.n_valid": {
+  "source": "coverage-valid datasets",
+  "value": "0"
+ },
+ "EXPL.upocp.n_valid": {
+  "source": "coverage-valid datasets",
+  "value": "0"
+ },
+ "EXPL.valid_all3": {
+  "source": "arms coverage-valid on all 3 datasets",
+  "value": "bc_aci_gdelay, bc_aci_grhat"
+ },
+ "recompute.max_abs_diff_D": {
+  "source": "independent recompute vs analysis_O1.json D",
+  "value": "2.8e-16"
+ },
+ "recompute.max_abs_diff_win": {
+  "source": "independent recompute vs cell_win_frac",
+  "value": "0.0e+00"
+ },
+ "recompute.n_cell_files": {
+  "source": "cells/*.csv",
+  "value": "371"
+ },
+ "recompute.ok": {
+  "source": "tolerance 1e-9 on D, exact on win",
+  "value": "True"
+ }
+}

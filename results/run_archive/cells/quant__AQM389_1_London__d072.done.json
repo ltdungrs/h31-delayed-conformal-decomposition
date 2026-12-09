@@ -1,0 +1,31 @@
+{
+ "cell": "quant__AQM389_1_London__d072",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 10589,
+ "n_rows": 324,
+ "n_steps": 6504,
+ "nonfinite_rows": 0,
+ "scored_hours": 4312,
+ "seconds": 4.163878700026544,
+ "sha256": "3ff1e37d3c1350a2072d4ae4c9d0c4c90b4c325db41b325ae1addb5731e94b0e",
+ "static": {
+  "k_i": 29.96603119452595,
+  "l0": 5.35544155675686,
+  "q_split": 7.222926439382746,
+  "scale": 3.084153401160126
+ },
+ "violations": 0
+}

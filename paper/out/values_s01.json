@@ -1,0 +1,818 @@
+{
+ "L2.max_absD": {
+  "source": "max |D| over the 6 L2 contrasts",
+  "value": "0.0230"
+ },
+ "L2.max_absD_pct": {
+  "source": "same, in % of the split_cp interval score (normIS units x 100)",
+  "value": "2.3"
+ },
+ "R-DELTA.beijing.all4": {
+  "source": "PREREG s4 R-DELTA conjunction",
+  "value": "False"
+ },
+ "R-DELTA.beijing.cv": {
+  "source": "analysis_O1.json coverage_valid bc_aci_grhat",
+  "value": "True"
+ },
+ "R-DELTA.n_pass": {
+  "source": "PREREG s4 R-DELTA",
+  "value": "0"
+ },
+ "R-DELTA.quant.all4": {
+  "source": "PREREG s4 R-DELTA conjunction",
+  "value": "False"
+ },
+ "R-DELTA.quant.cv": {
+  "source": "analysis_O1.json coverage_valid bc_aci_grhat",
+  "value": "True"
+ },
+ "R-DELTA.senseurcity.all4": {
+  "source": "PREREG s4 R-DELTA conjunction",
+  "value": "False"
+ },
+ "R-DELTA.senseurcity.cv": {
+  "source": "analysis_O1.json coverage_valid bc_aci_grhat",
+  "value": "True"
+ },
+ "R-DELTA.verdict": {
+  "source": "PREREG s4 R-DELTA",
+  "value": "NOT SUPPORTED"
+ },
+ "R-INT.n_neg": {
+  "source": "INT_grhat_on_bc: D<0 and p_holm<0.05 (descriptive count)",
+  "value": "1"
+ },
+ "R-INT.n_pos": {
+  "source": "PREREG s4 R-INT: D>0 and p_holm<0.05",
+  "value": "0"
+ },
+ "R-INT.verdict": {
+  "source": "PREREG s4 R-INT: >= 2 of 3",
+  "value": "does not hold"
+ },
+ "R-L1.beijing": {
+  "source": "PREREG s4 R-L1 applied",
+  "value": "matters, BC worse"
+ },
+ "R-L1.quant": {
+  "source": "PREREG s4 R-L1 applied",
+  "value": "matters, BC better"
+ },
+ "R-L1.senseurcity": {
+  "source": "PREREG s4 R-L1 applied",
+  "value": "matters, BC better"
+ },
+ "R-L2.n_neg": {
+  "source": "L2_grhat_vs_gdelay: D<0 and p_holm<0.05 (descriptive count)",
+  "value": "3"
+ },
+ "R-L2.n_pos": {
+  "source": "PREREG s4 R-L2: D>0 and p_holm<0.05",
+  "value": "0"
+ },
+ "R-L2.verdict": {
+  "source": "PREREG s4 R-L2: >= 2 of 3",
+  "value": "does not hold"
+ },
+ "W": {
+  "source": "study_O1.json nominal.window_W",
+  "value": "720"
+ },
+ "alpha": {
+  "source": "study_O1.json nominal.alpha",
+  "value": "0.1"
+ },
+ "analysis.sha256": {
+  "source": "sha256 (CRLF->LF) of analysis_O1.json",
+  "value": "e3af9518bb132dca0714aed9ee7794cfd687163a80a2bd9fb4360ed75760e7c8"
+ },
+ "beijing.DELTA_vs_acmcp.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.4250"
+ },
+ "beijing.DELTA_vs_acmcp.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.5118"
+ },
+ "beijing.DELTA_vs_acmcp.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.3159"
+ },
+ "beijing.DELTA_vs_acmcp.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "beijing.DELTA_vs_acmcp.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.95"
+ },
+ "beijing.DELTA_vs_bc_faci.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0274"
+ },
+ "beijing.DELTA_vs_bc_faci.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0113"
+ },
+ "beijing.DELTA_vs_bc_faci.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0406"
+ },
+ "beijing.DELTA_vs_bc_faci.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0072"
+ },
+ "beijing.DELTA_vs_bc_faci.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.04"
+ },
+ "beijing.DELTA_vs_kt.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0715"
+ },
+ "beijing.DELTA_vs_kt.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0181"
+ },
+ "beijing.DELTA_vs_kt.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.1173"
+ },
+ "beijing.DELTA_vs_kt.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0210"
+ },
+ "beijing.DELTA_vs_kt.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.08"
+ },
+ "beijing.DELTA_vs_upocp.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0907"
+ },
+ "beijing.DELTA_vs_upocp.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0523"
+ },
+ "beijing.DELTA_vs_upocp.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.1229"
+ },
+ "beijing.DELTA_vs_upocp.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "beijing.DELTA_vs_upocp.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.00"
+ },
+ "beijing.INT_grhat_on_bc.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0020"
+ },
+ "beijing.INT_grhat_on_bc.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0000"
+ },
+ "beijing.INT_grhat_on_bc.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0038"
+ },
+ "beijing.INT_grhat_on_bc.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.1176"
+ },
+ "beijing.INT_grhat_on_bc.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.31"
+ },
+ "beijing.L1_bc_at_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0556"
+ },
+ "beijing.L1_bc_at_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0368"
+ },
+ "beijing.L1_bc_at_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0723"
+ },
+ "beijing.L1_bc_at_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "beijing.L1_bc_at_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.05"
+ },
+ "beijing.L2_grhat_vs_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0019"
+ },
+ "beijing.L2_grhat_vs_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.0006"
+ },
+ "beijing.L2_grhat_vs_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0044"
+ },
+ "beijing.L2_grhat_vs_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.2480"
+ },
+ "beijing.L2_grhat_vs_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.39"
+ },
+ "beijing.L2_grhat_vs_gdelay.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0045"
+ },
+ "beijing.L2_grhat_vs_gdelay.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0016"
+ },
+ "beijing.L2_grhat_vs_gdelay.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0069"
+ },
+ "beijing.L2_grhat_vs_gdelay.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0138"
+ },
+ "beijing.L2_grhat_vs_gdelay.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.23"
+ },
+ "beijing.L3_faci_vs_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.0257"
+ },
+ "beijing.L3_faci_vs_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.0390"
+ },
+ "beijing.L3_faci_vs_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.0097"
+ },
+ "beijing.L3_faci_vs_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0098"
+ },
+ "beijing.L3_faci_vs_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.94"
+ },
+ "beijing.cells": {
+  "source": "eligible nodes x delays",
+  "value": "84"
+ },
+ "beijing.delays": {
+  "source": "study_O1.json delay_grid_hours",
+  "value": "1, 2, 3, 6, 12, 24, 48"
+ },
+ "beijing.n_tuning_cells": {
+  "source": "selections.json n_tuning_cells",
+  "value": "84"
+ },
+ "beijing.nodes_eligible": {
+  "source": "vendor/exclusions_P0_1.json eligible",
+  "value": "12"
+ },
+ "beijing.nodes_total": {
+  "source": "vendor/exclusions_P0_1.json",
+  "value": "12"
+ },
+ "beijing.test_hours": {
+  "source": "sum over delays of per_method split_cp n_hours",
+  "value": "969\\,882"
+ },
+ "boot.B": {
+  "source": "PREREG_O1 s3 (B = 10000)",
+  "value": "10000"
+ },
+ "boot.pholm_min": {
+  "source": "27/(1+B)",
+  "value": "0.0027"
+ },
+ "boot.pmin": {
+  "source": "1/(1+B)",
+  "value": "0.0001"
+ },
+ "master_seed": {
+  "source": "study_O1.json seeds.master_seed",
+  "value": "20261129"
+ },
+ "n_contrasts": {
+  "source": "analysis_O1.json contrasts",
+  "value": "27"
+ },
+ "n_sig_holm": {
+  "source": "analysis_O1.json p_holm<0.05",
+  "value": "23"
+ },
+ "prereg.sha256_lf": {
+  "source": "mentor_kit/PREREG_O1.txt",
+  "value": "c8d3815d46ef95ee35aaaf17cced2467db603de3f584835c1e0158867b2de144"
+ },
+ "quant.DELTA_vs_acmcp.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.6579"
+ },
+ "quant.DELTA_vs_acmcp.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.7247"
+ },
+ "quant.DELTA_vs_acmcp.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.5738"
+ },
+ "quant.DELTA_vs_acmcp.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.DELTA_vs_acmcp.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.80"
+ },
+ "quant.DELTA_vs_bc_faci.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0219"
+ },
+ "quant.DELTA_vs_bc_faci.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0165"
+ },
+ "quant.DELTA_vs_bc_faci.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0265"
+ },
+ "quant.DELTA_vs_bc_faci.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.DELTA_vs_bc_faci.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.09"
+ },
+ "quant.DELTA_vs_kt.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.1141"
+ },
+ "quant.DELTA_vs_kt.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.1411"
+ },
+ "quant.DELTA_vs_kt.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.0908"
+ },
+ "quant.DELTA_vs_kt.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.DELTA_vs_kt.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.89"
+ },
+ "quant.DELTA_vs_upocp.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.1455"
+ },
+ "quant.DELTA_vs_upocp.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.1681"
+ },
+ "quant.DELTA_vs_upocp.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.1241"
+ },
+ "quant.DELTA_vs_upocp.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.DELTA_vs_upocp.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.97"
+ },
+ "quant.INT_grhat_on_bc.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0075"
+ },
+ "quant.INT_grhat_on_bc.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0034"
+ },
+ "quant.INT_grhat_on_bc.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0110"
+ },
+ "quant.INT_grhat_on_bc.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0072"
+ },
+ "quant.INT_grhat_on_bc.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.14"
+ },
+ "quant.L1_bc_at_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.1061"
+ },
+ "quant.L1_bc_at_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.1242"
+ },
+ "quant.L1_bc_at_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.0890"
+ },
+ "quant.L1_bc_at_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.L1_bc_at_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.87"
+ },
+ "quant.L2_grhat_vs_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0191"
+ },
+ "quant.L2_grhat_vs_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0130"
+ },
+ "quant.L2_grhat_vs_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0245"
+ },
+ "quant.L2_grhat_vs_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.L2_grhat_vs_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.05"
+ },
+ "quant.L2_grhat_vs_gdelay.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0076"
+ },
+ "quant.L2_grhat_vs_gdelay.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0049"
+ },
+ "quant.L2_grhat_vs_gdelay.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0102"
+ },
+ "quant.L2_grhat_vs_gdelay.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.L2_grhat_vs_gdelay.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.09"
+ },
+ "quant.L3_faci_vs_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.0251"
+ },
+ "quant.L3_faci_vs_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.0292"
+ },
+ "quant.L3_faci_vs_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.0210"
+ },
+ "quant.L3_faci_vs_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "quant.L3_faci_vs_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.95"
+ },
+ "quant.cells": {
+  "source": "eligible nodes x delays",
+  "value": "133"
+ },
+ "quant.delays": {
+  "source": "study_O1.json delay_grid_hours",
+  "value": "1, 3, 6, 12, 24, 72, 168"
+ },
+ "quant.n_tuning_cells": {
+  "source": "selections.json n_tuning_cells",
+  "value": "133"
+ },
+ "quant.nodes_eligible": {
+  "source": "vendor/exclusions_P0_1.json eligible",
+  "value": "19"
+ },
+ "quant.nodes_total": {
+  "source": "vendor/exclusions_P0_1.json",
+  "value": "76"
+ },
+ "quant.test_hours": {
+  "source": "sum over delays of per_method split_cp n_hours",
+  "value": "587\\,307"
+ },
+ "selection.fallback": {
+  "source": "selections.json log",
+  "value": "FALLBACK fixed_gamma senseurcity d=168"
+ },
+ "selection.gdelay.a": {
+  "source": "selections.json g_pair",
+  "value": "0.05"
+ },
+ "selection.gdelay.b": {
+  "source": "selections.json g_pair",
+  "value": "4"
+ },
+ "selection.grhat.a": {
+  "source": "selections.json g_pair",
+  "value": "0.005"
+ },
+ "selection.grhat.b": {
+  "source": "selections.json g_pair",
+  "value": "8"
+ },
+ "selection.n_fallback": {
+  "source": "selections.json log",
+  "value": "1"
+ },
+ "selection.timing_violations": {
+  "source": "selections.json timing_violations",
+  "value": "0"
+ },
+ "selfcheck.all_pass": {
+  "source": "self_check_report.json all_pass",
+  "value": "True"
+ },
+ "selfcheck.n_checks": {
+  "source": "self_check_report.json checks",
+  "value": "9"
+ },
+ "selfcheck.s5": {
+  "source": "self_check_report.json S5",
+  "value": "371/371 done"
+ },
+ "selfcheck.violations": {
+  "source": "self_check_report.json S8",
+  "value": "0"
+ },
+ "senseurcity.DELTA_vs_acmcp.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.6771"
+ },
+ "senseurcity.DELTA_vs_acmcp.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.7815"
+ },
+ "senseurcity.DELTA_vs_acmcp.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.5339"
+ },
+ "senseurcity.DELTA_vs_acmcp.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "senseurcity.DELTA_vs_acmcp.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.79"
+ },
+ "senseurcity.DELTA_vs_bc_faci.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0238"
+ },
+ "senseurcity.DELTA_vs_bc_faci.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0157"
+ },
+ "senseurcity.DELTA_vs_bc_faci.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0296"
+ },
+ "senseurcity.DELTA_vs_bc_faci.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "senseurcity.DELTA_vs_bc_faci.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.02"
+ },
+ "senseurcity.DELTA_vs_kt.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.1790"
+ },
+ "senseurcity.DELTA_vs_kt.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.2319"
+ },
+ "senseurcity.DELTA_vs_kt.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.1399"
+ },
+ "senseurcity.DELTA_vs_kt.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "senseurcity.DELTA_vs_kt.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.95"
+ },
+ "senseurcity.DELTA_vs_upocp.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.2005"
+ },
+ "senseurcity.DELTA_vs_upocp.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.2405"
+ },
+ "senseurcity.DELTA_vs_upocp.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.1654"
+ },
+ "senseurcity.DELTA_vs_upocp.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "senseurcity.DELTA_vs_upocp.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.98"
+ },
+ "senseurcity.INT_grhat_on_bc.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.0006"
+ },
+ "senseurcity.INT_grhat_on_bc.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.0052"
+ },
+ "senseurcity.INT_grhat_on_bc.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0046"
+ },
+ "senseurcity.INT_grhat_on_bc.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.8153"
+ },
+ "senseurcity.INT_grhat_on_bc.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.29"
+ },
+ "senseurcity.L1_bc_at_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.1702"
+ },
+ "senseurcity.L1_bc_at_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.1947"
+ },
+ "senseurcity.L1_bc_at_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.1498"
+ },
+ "senseurcity.L1_bc_at_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "senseurcity.L1_bc_at_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.94"
+ },
+ "senseurcity.L2_grhat_vs_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0230"
+ },
+ "senseurcity.L2_grhat_vs_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0017"
+ },
+ "senseurcity.L2_grhat_vs_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0403"
+ },
+ "senseurcity.L2_grhat_vs_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0744"
+ },
+ "senseurcity.L2_grhat_vs_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.16"
+ },
+ "senseurcity.L2_grhat_vs_gdelay.D": {
+  "source": "analysis_O1.json",
+  "value": "-0.0104"
+ },
+ "senseurcity.L2_grhat_vs_gdelay.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "-0.0058"
+ },
+ "senseurcity.L2_grhat_vs_gdelay.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "-0.0142"
+ },
+ "senseurcity.L2_grhat_vs_gdelay.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "senseurcity.L2_grhat_vs_gdelay.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.19"
+ },
+ "senseurcity.L3_faci_vs_fixed.D": {
+  "source": "analysis_O1.json",
+  "value": "+0.0475"
+ },
+ "senseurcity.L3_faci_vs_fixed.hi": {
+  "source": "analysis_O1.json ci95[1]",
+  "value": "+0.0557"
+ },
+ "senseurcity.L3_faci_vs_fixed.lo": {
+  "source": "analysis_O1.json ci95[0]",
+  "value": "+0.0358"
+ },
+ "senseurcity.L3_faci_vs_fixed.pholm": {
+  "source": "analysis_O1.json p_holm",
+  "value": "0.0027"
+ },
+ "senseurcity.L3_faci_vs_fixed.win": {
+  "source": "analysis_O1.json cell_win_frac",
+  "value": "0.95"
+ },
+ "senseurcity.cells": {
+  "source": "eligible nodes x delays",
+  "value": "154"
+ },
+ "senseurcity.delays": {
+  "source": "study_O1.json delay_grid_hours",
+  "value": "1, 3, 6, 12, 24, 72, 168"
+ },
+ "senseurcity.n_tuning_cells": {
+  "source": "selections.json n_tuning_cells",
+  "value": "154"
+ },
+ "senseurcity.nodes_eligible": {
+  "source": "vendor/exclusions_P0_1.json eligible",
+  "value": "22"
+ },
+ "senseurcity.nodes_total": {
+  "source": "vendor/exclusions_P0_1.json",
+  "value": "84"
+ },
+ "senseurcity.test_hours": {
+  "source": "sum over delays of per_method split_cp n_hours",
+  "value": "490\\,973"
+ },
+ "tally.DELTA_vs_bc_faci.base_sig": {
+  "source": "count D<0 & p_holm<0.05",
+  "value": "3"
+ },
+ "tally.DELTA_vs_bc_faci.chal_sig": {
+  "source": "count D>0 & p_holm<0.05",
+  "value": "0"
+ },
+ "tally.L1_bc_at_fixed.base_sig": {
+  "source": "count D<0 & p_holm<0.05",
+  "value": "1"
+ },
+ "tally.L1_bc_at_fixed.chal_sig": {
+  "source": "count D>0 & p_holm<0.05",
+  "value": "2"
+ },
+ "tally.L2_grhat_vs_gdelay.base_sig": {
+  "source": "count D<0 & p_holm<0.05",
+  "value": "3"
+ },
+ "tally.L2_grhat_vs_gdelay.chal_sig": {
+  "source": "count D>0 & p_holm<0.05",
+  "value": "0"
+ },
+ "tally.L3_faci_vs_fixed.base_sig": {
+  "source": "count D<0 & p_holm<0.05",
+  "value": "0"
+ },
+ "tally.L3_faci_vs_fixed.chal_sig": {
+  "source": "count D>0 & p_holm<0.05",
+  "value": "3"
+ },
+ "tol": {
+  "source": "study_O1.json nominal.coverage_tolerance_abs",
+  "value": "0.01"
+ },
+ "total_cells": {
+  "source": "sum of dataset cells",
+  "value": "371"
+ },
+ "total_test_hours": {
+  "source": "sum of dataset test hours",
+  "value": "2\\,048\\,162"
+ }
+}

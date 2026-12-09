@@ -1,0 +1,46 @@
+﻿PASS  T1 split CP coverage, iid N(0,1), q = z_0.95: 0.89854 expected [0.897154, 0.902846]  closed form 0.90, 3-sigma band
+PASS  T1b split CP width: 3.289707253902946 expected [3.2897072529029443, 3.2897072549029445]  exact 2*z_0.95
+PASS  T2w aci widths finite and mean width <= 32.90, delay 1: True expected [None, None]  mean width 3.318051370118924; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 aci long-run coverage iid, delay 1: 0.90002 expected [0.89, 0.91]  acceptance band (asymptotic 0.90)
+PASS  T2w faci widths finite and mean width <= 32.90, delay 1: True expected [None, None]  mean width 3.3147877653443656; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 faci long-run coverage iid, delay 1: 0.89992 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2w kt widths finite and mean width <= 32.90, delay 1: True expected [None, None]  mean width 3.281424839838522; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 kt long-run coverage iid, delay 1: 0.89706 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2w up widths finite and mean width <= 32.90, delay 1: True expected [None, None]  mean width 3.3122947824581037; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 up long-run coverage iid, delay 1: 0.89621 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2w acmcp widths finite and mean width <= 32.90, delay 1: True expected [None, None]  mean width 3.437148853912198; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 acmcp long-run coverage iid, delay 1: 0.89989 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2 timing violations delay 1: True expected [None, None]  violations 0, min feed lag 1 >= 1
+PASS  T2w aci widths finite and mean width <= 32.90, delay 24: True expected [None, None]  mean width 3.3166112716391853; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 aci long-run coverage iid, delay 24: 0.90003 expected [0.89, 0.91]  acceptance band (asymptotic 0.90)
+PASS  T2w faci widths finite and mean width <= 32.90, delay 24: True expected [None, None]  mean width 3.315832117457743; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 faci long-run coverage iid, delay 24: 0.90037 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2w kt widths finite and mean width <= 32.90, delay 24: True expected [None, None]  mean width 3.192913123516778; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+INFO  kt coverage delay 24 = 0.8849 (D interleaved copies, ~4250 rounds each; not gated)
+PASS  T2w up widths finite and mean width <= 32.90, delay 24: True expected [None, None]  mean width 3.3427772259846824; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+INFO  up coverage delay 24 = 0.8840 (D interleaved copies, ~4250 rounds each; not gated)
+PASS  T2w acmcp widths finite and mean width <= 32.90, delay 24: True expected [None, None]  mean width 3.6528388214675878; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 acmcp long-run coverage iid, delay 24: 0.90001 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2 timing violations delay 24: True expected [None, None]  violations 0, min feed lag 24 >= 24
+PASS  T2w aci widths finite and mean width <= 32.90, delay 168: True expected [None, None]  mean width 3.346941555451646; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 aci long-run coverage iid, delay 168: 0.90004 expected [0.89, 0.91]  acceptance band (asymptotic 0.90)
+PASS  T2w faci widths finite and mean width <= 32.90, delay 168: True expected [None, None]  mean width 3.338328006662354; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 faci long-run coverage iid, delay 168: 0.90213 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2w kt widths finite and mean width <= 32.90, delay 168: True expected [None, None]  mean width 3.028082499700936; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+INFO  kt coverage delay 168 = 0.8577 (D interleaved copies, ~607 rounds each; not gated)
+PASS  T2w up widths finite and mean width <= 32.90, delay 168: True expected [None, None]  mean width 3.389349468793131; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+INFO  up coverage delay 168 = 0.8614 (D interleaved copies, ~607 rounds each; not gated)
+PASS  T2w acmcp widths finite and mean width <= 32.90, delay 168: True expected [None, None]  mean width 11.311569323186129; bound = 10 x 2 z_0.95 (sanity, not a closed form)
+PASS  T2 acmcp long-run coverage iid, delay 168: 0.90243 expected [0.88, 0.92]  acceptance band (asymptotic 0.90)
+PASS  T2 timing violations delay 168: True expected [None, None]  violations 0, min feed lag 168 >= 168
+PASS  T2c KT under delay 24 == 24 independent copies of arXiv 2412.19318 Alg. 1 (re-implemented from the paper): True expected [None, None]  allclose 1e-12
+PASS  T2c UP-OCP under delay 24 == 24 independent copies of arXiv 2602.03168 Alg. 1 (re-implemented from the paper): True expected [None, None]  allclose 1e-12
+PASS  T3 plain ACI width, e = 5 + Z: 12.59240207846389 expected [12.0, 13.1]  ~ 2*(5 + z_0.90) = 12.563
+PASS  T3 BC-ACI width, e = 5 + Z: 3.364847878218969 expected [3.1, 3.6]  ~ 2*z_0.95*sqrt(1 + lambda/(2-lambda)) = 3.332
+PASS  T3 BC-ACI coverage: 0.89986 expected [0.89, 0.91]  0.90 +/- 0.01
+PASS  T5 identities: gdelay(b=0) == grhat(b=0) == BC(dead-zone inf) == fixed: True expected [None, None]  bitwise equal arrays
+PASS  T6 information timing (spy, delay 72): labels fed before t >= u + delay: True expected [None, None]  violations 0, labels fed 27928
+PASS  T6b audit fires when 1 h of leakage is injected (delay 72): True expected [None, None]  violations 28000 (must be > 0), min lag 71
+PASS  T7 L_hat recovery, AR(1) phi=0.9 + white noise sd 0.3: 9.3812402112873 expected [9.0167, 9.9658]  L = 9.4912 +/- 5 %
+PASS  T8 determinism (two identical runs): True expected [None, None]  0f3fb56efb7288c4
+SMOKE TEST ALL PASS (41/41)

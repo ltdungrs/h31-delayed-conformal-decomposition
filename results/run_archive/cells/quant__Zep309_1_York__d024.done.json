@@ -1,0 +1,31 @@
+{
+ "cell": "quant__Zep309_1_York__d024",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 14701,
+ "n_rows": 552,
+ "n_steps": 11352,
+ "nonfinite_rows": 0,
+ "scored_hours": 7500,
+ "seconds": 6.033226400002604,
+ "sha256": "c79d53b70204b582579e5d5a7965456a2565eda8e804384245bf57d9d04d97d7",
+ "static": {
+  "k_i": 45.633210588206424,
+  "l0": 6.9762109365209,
+  "q_split": 24.04454229305813,
+  "scale": 8.02545425782087
+ },
+ "violations": 0
+}

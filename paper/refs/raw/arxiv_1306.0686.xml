@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/xCT/JaBE2Si0buyIO74LqHE1CXY</id>
+  <title>arXiv Query: search_query=&amp;id_list=1306.0686&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-08T15:29:46Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=1306.0686" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1306.0686v2</id>
+    <title>Online Learning under Delayed Feedback</title>
+    <updated>2013-06-05T01:01:04Z</updated>
+    <link href="https://arxiv.org/abs/1306.0686v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1306.0686v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Online learning with delayed feedback has received increasing attention recently due to its several applications in distributed, web-based learning problems. In this paper we provide a systematic study of the topic, and analyze the effect of delay on the regret of online learning algorithms. Somewhat surprisingly, it turns out that delay increases the regret in a multiplicative way in adversarial problems, and in an additive way in stochastic problems. We give meta-algorithms that transform, in a black-box fashion, algorithms developed for the non-delayed case into ones that can handle the presence of delays in the feedback loop. Modifications of the well-known UCB algorithm are also developed for the bandit problem with delayed feedback, with the advantage over the meta-algorithms that they can be implemented with lower complexity.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-04T07:39:21Z</published>
+    <arxiv:comment>Extended version of a paper accepted to ICML-2013</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Pooria Joulani</name>
+    </author>
+    <author>
+      <name>András György</name>
+    </author>
+    <author>
+      <name>Csaba Szepesvári</name>
+    </author>
+  </entry>
+</feed>

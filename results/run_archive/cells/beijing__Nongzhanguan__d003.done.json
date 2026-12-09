@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Nongzhanguan__d003",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 29904,
+ "n_rows": 1008,
+ "n_steps": 17570,
+ "nonfinite_rows": 0,
+ "scored_hours": 11739,
+ "seconds": 10.068566300004022,
+ "sha256": "62f543866cc372b6b52273dbce56f09b80eeb9946eaa350da18ad832b176e2a8",
+ "static": {
+  "k_i": 682.6768340029539,
+  "l0": 16.489049748817248,
+  "q_split": 56.8971846686368,
+  "scale": 15.455733517018189
+ },
+ "violations": 0
+}

@@ -1,0 +1,69 @@
+{
+ "beijing": {
+  "fixed_gamma": {
+   "1": 0.01,
+   "12": 0.001,
+   "2": 0.005,
+   "24": 0.001,
+   "3": 0.001,
+   "48": 0.001,
+   "6": 0.001
+  },
+  "variant": {
+   "faci": "inter",
+   "kt": "inter",
+   "upocp": "inter"
+  }
+ },
+ "g_pair": {
+  "gdelay": [
+   0.05,
+   4
+  ],
+  "grhat": [
+   0.005,
+   8
+  ]
+ },
+ "log": [
+  "FALLBACK fixed_gamma senseurcity d=168"
+ ],
+ "n_tuning_cells": {
+  "beijing": 84,
+  "quant": 133,
+  "senseurcity": 154
+ },
+ "quant": {
+  "fixed_gamma": {
+   "1": 0.1,
+   "12": 0.005,
+   "168": 0.001,
+   "24": 0.001,
+   "3": 0.01,
+   "6": 0.005,
+   "72": 0.001
+  },
+  "variant": {
+   "faci": "inter",
+   "kt": "inter",
+   "upocp": "inter"
+  }
+ },
+ "senseurcity": {
+  "fixed_gamma": {
+   "1": 0.1,
+   "12": 0.001,
+   "168": 0.002,
+   "24": 0.001,
+   "3": 0.02,
+   "6": 0.01,
+   "72": 0.001
+  },
+  "variant": {
+   "faci": "inter",
+   "kt": "inter",
+   "upocp": "inter"
+  }
+ },
+ "timing_violations": 0
+}

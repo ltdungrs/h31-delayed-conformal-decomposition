@@ -1,0 +1,13 @@
+PASS  G1 six authors in RESEARCH_AUTHORS print order, corresponding = first  ['Dung Le Trung', 'Dat Lam Quoc', 'Truong Nguyen Xuan', 'Quang Le Nhut Thanh', 'Trung Lam Van', 'Loi Truong Nguyen Thang']
+PASS  G2 abstract <= 300 words and states the negative result for the method delta  words=281
+PASS  G3 every placeholder resolved and traced to a stdout line  keys=96
+PASS  G4 no unexplained numeric literal outside placeholders  literals=['0', '0.01', '0.05', '0.5', '0.90', '1', '1.1', '12', '13', '168', '17', '2', '20', '200', '2000', '24', '27', '3', '4', '40', '48', '50', '7', '720', '90', '95'] unexplained=[]
+PASS  G5a no forbidden superiority/novelty wording  []
+PASS  G5b MCU/energy/embedded mentioned only in negated sentences  1 sentence(s)
+PASS  G6 every EXPLORATORY value appears only inside the exploratory subsection  18 uses
+PASS  G6b exploratory tables/figures carry EXPLORATORY in file name and sit in the exploratory subsection  ['fig_EXPLORATORY_delay.pdf', 'tab_EXPLORATORY_arms.tex']
+PASS  G7 standing declarations present (SUBMISSION_DEFAULTS s2)  
+PASS  G8 PDF built, 0 undefined references, no overfull box > 10 pt  pages=12 overfull=[]
+PASS  G9 every table/figure label is referenced in the text  unreferenced=set()
+PASS  G10 investor round-8 objections R8-2..R8-8 handled in text  []
+verify_gates: 12/12 PASS

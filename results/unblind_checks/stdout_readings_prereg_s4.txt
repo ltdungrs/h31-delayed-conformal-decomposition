@@ -1,0 +1,10 @@
+R-L1 (L1_bc_at_fixed, p_holm<0.05, sign):
+  beijing: matters=True direction=BC worse D=-0.0556 p_holm=0.0027
+  quant: matters=True direction=BC better D=+0.1061 p_holm=0.0027
+  senseurcity: matters=True direction=BC better D=+0.1702 p_holm=0.0027
+R-L2 datasets with grhat>gdelay significant: 0/3 -> matters=False
+R-INT datasets with grhat on BC D>0 significant: 0/3 -> adds=False
+  beijing: all4 DELTA D>0&sig=False bc_aci_grhat coverage_valid=True  [bc_faci D=-0.0274, acmcp D=+0.4250, kt D=-0.0715, upocp D=-0.0907]
+  quant: all4 DELTA D>0&sig=False bc_aci_grhat coverage_valid=True  [bc_faci D=-0.0219, acmcp D=+0.6579, kt D=+0.1141, upocp D=+0.1455]
+  senseurcity: all4 DELTA D>0&sig=False bc_aci_grhat coverage_valid=True  [bc_faci D=-0.0238, acmcp D=+0.6771, kt D=+0.1790, upocp D=+0.2005]
+R-DELTA datasets passing: 0/3 -> NOT SUPPORTED

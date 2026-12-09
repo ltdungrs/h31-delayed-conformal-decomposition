@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Wanliu__d003",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 31077,
+ "n_rows": 1020,
+ "n_steps": 18311,
+ "nonfinite_rows": 0,
+ "scored_hours": 12054,
+ "seconds": 10.635303399991244,
+ "sha256": "1614c3b2db1eb72c82f51112dfa284865def860322d3c4bde2011dc2855c4d41",
+ "static": {
+  "k_i": 475.2913630006294,
+  "l0": 17.793796481834846,
+  "q_split": 48.231688459152664,
+  "scale": 13.903515110683898
+ },
+ "violations": 0
+}

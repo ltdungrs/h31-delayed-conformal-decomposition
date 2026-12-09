@@ -1,0 +1,31 @@
+{
+ "cell": "quant__Zep311_2_London__d168",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 5959,
+ "n_rows": 216,
+ "n_steps": 3526,
+ "nonfinite_rows": 0,
+ "scored_hours": 2157,
+ "seconds": 1.9440947999828495,
+ "sha256": "dd7560793f5540a732f3c01c46e119b8d9aafa8590e277db404dec0a9d04581a",
+ "static": {
+  "k_i": 18.75648327805551,
+  "l0": 4.266982618390795,
+  "q_split": 6.633861612766458,
+  "scale": 2.856919227424092
+ },
+ "violations": 0
+}

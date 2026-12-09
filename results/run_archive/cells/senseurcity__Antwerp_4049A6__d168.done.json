@@ -1,0 +1,31 @@
+{
+ "cell": "senseurcity__Antwerp_4049A6__d168",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 8411,
+ "n_rows": 264,
+ "n_steps": 5350,
+ "nonfinite_rows": 0,
+ "scored_hours": 3454,
+ "seconds": 3.338387800002238,
+ "sha256": "8e62b76a9ca256601ad152cc1e7b17ea806e90878810d0d8bed229f3120dfd01",
+ "static": {
+  "k_i": 40.54633555895168,
+  "l0": 4.696161856645795,
+  "q_split": 10.418880784702782,
+  "scale": 3.304898135739008
+ },
+ "violations": 0
+}

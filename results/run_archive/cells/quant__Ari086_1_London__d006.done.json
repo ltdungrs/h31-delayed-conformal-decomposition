@@ -1,0 +1,31 @@
+{
+ "cell": "quant__Ari086_1_London__d006",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 9547,
+ "n_rows": 312,
+ "n_steps": 5646,
+ "nonfinite_rows": 0,
+ "scored_hours": 3603,
+ "seconds": 3.257039399992209,
+ "sha256": "69d1cb081d900c763e82ec60ec1a7b88a800fecd5d35b88409cdf6debd848bf9",
+ "static": {
+  "k_i": 26.485215737715457,
+  "l0": 5.749278591334003,
+  "q_split": 16.233880626748977,
+  "scale": 4.052721546559658
+ },
+ "violations": 0
+}

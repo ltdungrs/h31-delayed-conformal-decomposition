@@ -1,0 +1,31 @@
+{
+ "cell": "senseurcity__Oslo_40642E__d003",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 6932,
+ "n_rows": 264,
+ "n_steps": 5661,
+ "nonfinite_rows": 0,
+ "scored_hours": 2744,
+ "seconds": 3.197845699993195,
+ "sha256": "3869f71bef0ac31683a2634b2ccc5c55bf2d719415dc8f6f83b4473d8b328a43",
+ "static": {
+  "k_i": 30.48125190298004,
+  "l0": 5.7903260779754175,
+  "q_split": 6.045734515291442,
+  "scale": 3.0891976338866463
+ },
+ "violations": 0
+}

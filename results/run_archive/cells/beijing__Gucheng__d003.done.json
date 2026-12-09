@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Gucheng__d003",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 29984,
+ "n_rows": 1020,
+ "n_steps": 17787,
+ "nonfinite_rows": 0,
+ "scored_hours": 11576,
+ "seconds": 10.880707000003895,
+ "sha256": "7ff551cde618de2746df3a924c2d46cc29aa4f73c1e99e3cbe6be45e09973446",
+ "static": {
+  "k_i": 430.15555607862115,
+  "l0": 17.340433393737822,
+  "q_split": 49.85705603330808,
+  "scale": 13.850261132806793
+ },
+ "violations": 0
+}

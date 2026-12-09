@@ -1,0 +1,47 @@
+{
+ "all_pass": true,
+ "files": [
+  {
+   "PASS": true,
+   "bytes": 8192212,
+   "download_error": null,
+   "exists": true,
+   "path": "beijing_uci501.zip",
+   "sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+   "sha256_ok": true
+  },
+  {
+   "PASS": true,
+   "bytes": 5703882048,
+   "download_error": null,
+   "exists": true,
+   "md5": "821fb5eb0124009e958d43e61220f4fd",
+   "md5_ok": true,
+   "path": "senseurcity_data_v03.zip",
+   "sha256": "a813c1359dedf9815c52de9e90a79b7faa570013946ef498a6a8d3f62cd01977",
+   "sha256_ok": true
+  },
+  {
+   "PASS": true,
+   "bytes": 476864853,
+   "download_error": null,
+   "exists": true,
+   "md5": "7f8665948c58014f4dde1122d5f438e6",
+   "md5_ok": true,
+   "path": "quant/QUANT_SensorSystems_hourly.csv",
+   "sha256": "a8fa398aacd7bb5c5c320df6675a8dccb146d4e44d0c6f392b4d5acf76fc4d1f",
+   "sha256_ok": true
+  },
+  {
+   "PASS": true,
+   "bytes": 26658532,
+   "download_error": null,
+   "exists": true,
+   "md5": "51df9e9632f21e5a8fcbed11662cab45",
+   "md5_ok": true,
+   "path": "quant/QUANT_Reference_hourly.csv",
+   "sha256": "079a686e4c01193415429bf7a6fde22b6911014af308200d8c2068fac7390585",
+   "sha256_ok": true
+  }
+ ]
+}

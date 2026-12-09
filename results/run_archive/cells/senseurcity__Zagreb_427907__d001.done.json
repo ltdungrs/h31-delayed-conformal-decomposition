@@ -1,0 +1,31 @@
+{
+ "cell": "senseurcity__Zagreb_427907__d001",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 6317,
+ "n_rows": 228,
+ "n_steps": 4147,
+ "nonfinite_rows": 0,
+ "scored_hours": 2494,
+ "seconds": 2.5115915999922436,
+ "sha256": "9784c17705db5b46d7c74c75b65cb5020eb1dee761eb038651a8cdd709c19c7c",
+ "static": {
+  "k_i": 60.94009498662515,
+  "l0": 3.6170501275520914,
+  "q_split": 15.999437488205192,
+  "scale": 6.73890107419594
+ },
+ "violations": 0
+}

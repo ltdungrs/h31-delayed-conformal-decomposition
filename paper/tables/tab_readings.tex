@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Pre-stated readings of PREREG\_O1 \S4 applied to Table~\ref{tab:contrasts} by \texttt{readings\_prereg\_s4.py} (re-derived by \texttt{s01\_confirmatory.py}).}
+\label{tab:readings}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}}
+\toprule
+Reading & Pre-stated rule & Outcome\\
+\midrule
+R-L1 & L1 matters on a dataset iff \texttt{L1\_bc\_at\_fixed} has $p_\mathrm{Holm}<0.05$; sign gives direction & Beijing: matters, BC worse; QUANT: matters, BC better; SensEURCity: matters, BC better\\
+R-L2 & persistence beyond delay matters iff \texttt{L2\_grhat\_vs\_gdelay} has $D>0$, $p_\mathrm{Holm}<0.05$ on $\ge 2$ of 3 datasets & 0/3 datasets; does not hold ($D<0$ significant on 3/3)\\
+R-INT & persistence adds on top of BC iff \texttt{INT\_grhat\_on\_bc} has $D>0$, $p_\mathrm{Holm}<0.05$ on $\ge 2$ of 3 & 0/3 datasets; does not hold ($D<0$ significant on 1/3)\\
+R-DELTA & method delta supported iff on $\ge 2$ of 3 datasets all four \texttt{DELTA\_*} have $D>0$, $p_\mathrm{Holm}<0.05$, and \texttt{bc\_aci\_grhat} is coverage-valid & 0/3 datasets; \textbf{NOT SUPPORTED}\\
+\bottomrule
+\end{tabular}
+\end{table}

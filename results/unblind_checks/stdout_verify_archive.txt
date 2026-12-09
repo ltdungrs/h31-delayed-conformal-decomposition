@@ -1,0 +1,4 @@
+e51dcb127008ff5b400e8b38646ab53a9e7809473affa8495ce2765c7bc7e9d6 *_selfrun_y545/out/results_H31_O1_20261207T091932Z.tar.gz
+PASS archive sha256 e51dcb127008ff5b400e8b38646ab53a9e7809473affa8495ce2765c7bc7e9d6
+listed 1133, mismatching/missing 0, unlisted 0
+ARCHIVE OK

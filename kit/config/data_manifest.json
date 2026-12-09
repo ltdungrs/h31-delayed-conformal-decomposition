@@ -1,0 +1,17 @@
+{
+ "note": "Reference sha256 values come from the H31 P0.1 download of 2026-11-24 (specs_learning/experiment_data/H31_pilot_2026-11-24/data_manifest_P0.json). beijing_uci501.zip and QUANT_Reference_hourly.csv were downloaded again on 2026-11-29 and their sha256 matched. Zenodo md5 values were re-read from the Zenodo REST API on 2026-11-29 and matched.",
+ "files": [
+  {"dataset": "beijing", "path": "beijing_uci501.zip",
+   "url": "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip",
+   "bytes": 8192212, "sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4", "md5_publisher": null},
+  {"dataset": "senseurcity", "path": "senseurcity_data_v03.zip",
+   "url": "https://zenodo.org/api/records/17858205/files/senseurcity_data_v03.zip/content",
+   "bytes": 5703882048, "sha256": "a813c1359dedf9815c52de9e90a79b7faa570013946ef498a6a8d3f62cd01977", "md5_publisher": "821fb5eb0124009e958d43e61220f4fd"},
+  {"dataset": "quant", "path": "quant/QUANT_SensorSystems_hourly.csv",
+   "url": "https://zenodo.org/api/records/10775692/files/QUANT_SensorSystems_hourly.csv/content",
+   "bytes": 476864853, "sha256": "a8fa398aacd7bb5c5c320df6675a8dccb146d4e44d0c6f392b4d5acf76fc4d1f", "md5_publisher": "7f8665948c58014f4dde1122d5f438e6"},
+  {"dataset": "quant", "path": "quant/QUANT_Reference_hourly.csv",
+   "url": "https://zenodo.org/api/records/10775692/files/QUANT_Reference_hourly.csv/content",
+   "bytes": 26658532, "sha256": "079a686e4c01193415429bf7a6fde22b6911014af308200d8c2068fac7390585", "md5_publisher": "51df9e9632f21e5a8fcbed11662cab45"}
+ ]
+}

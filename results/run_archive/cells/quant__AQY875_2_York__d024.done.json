@@ -1,0 +1,31 @@
+{
+ "cell": "quant__AQY875_2_York__d024",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 9654,
+ "n_rows": 324,
+ "n_steps": 5980,
+ "nonfinite_rows": 0,
+ "scored_hours": 3889,
+ "seconds": 3.1506340999912936,
+ "sha256": "8489e9f1201316d1ef8599ab279afa74cf011f26d130cfd51c068255a1d727ad",
+ "static": {
+  "k_i": 51.59458480860351,
+  "l0": 4.051672138303376,
+  "q_split": 26.716889368664823,
+  "scale": 9.03773239814761
+ },
+ "violations": 0
+}

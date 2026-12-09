@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GQyOtXo9DfulmN2vjNid0wYvzG4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2609.07251&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-08T15:29:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2609.07251" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.07251v1</id>
+    <title>Adaptive Conformal Inference Under Delayed Feedback: Coverage Guarantees and a Delay-to-Memory Diagnostic</title>
+    <updated>2026-09-07T09:10:48Z</updated>
+    <link href="https://arxiv.org/abs/2609.07251v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.07251v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Adaptive Conformal Inference (ACI) extends conformal prediction to non-exchangeable settings by adjusting the nominal miscoverage level online in response to recent coverage errors. When forecasts are issued with horizon $τ$, however, the outcome needed to evaluate a prediction is observed only $τ$ steps later, so these adaptive updates must rely on delayed feedback. We study this setting and ask how the effect of delay depends on the persistence of the residual process. First, we show that the $τ$-delayed ACI recursion can be decomposed into $τ$ interleaved ACI-like sequences. This representation yields a finite-sample bound on long-run empirical coverage with explicit dependence on $τ$. We also derive an approximate marginal coverage bound that relates coverage deviation to changes in the underlying environment across the forecast horizon and to the adaptation rate $γ$. We then introduce the delay-to-memory ratio $r=τ/L$, where $L$ is the time scale over which the temporal signal driving non-exchangeability decays. Simulation results show that the usefulness of this ratio depends on the form of temporal dependence: it strongly organizes performance under AR(1) dependence, is less predictive of overall performance under GARCH(1,1) and Markov switching, but more clearly characterizes when scale normalization remains useful in those settings. Abrupt mean- and variance-shift experiments further show that the preferred adaptation rate depends on the residual dynamics. Overall, the results show that the effect of forecast delay is best understood relative to the time scale over which past residual information remains relevant.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-07T09:10:48Z</published>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Lama El Halabi</name>
+    </author>
+    <author>
+      <name>Adam Brandt</name>
+    </author>
+  </entry>
+</feed>

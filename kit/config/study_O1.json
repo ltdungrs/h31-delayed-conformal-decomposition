@@ -1,0 +1,190 @@
+{
+ "study_id": "H31_O1_mentor_v1.1",
+ "frozen_on": "2026-11-29 (research-producer), before any O1 result exists; P0 (analysis_plan_P0 v1.4) has no results file and is NOT reused as a decision rule; v1.1 2026-11-29 after investor review B1-B3/M1-M4, still before any O1 cell was computed",
+ "nominal": {
+  "alpha": 0.1,
+  "target_coverage": 0.9,
+  "coverage_tolerance_abs": 0.01,
+  "window_W": 720
+ },
+ "seeds": {
+  "master_seed": 20261129,
+  "spawn": "numpy.random.SeedSequence(master_seed).spawn(3): [0] block bootstrap, [1] self-check cell sample, [2] smoke-test synthetic streams"
+ },
+ "datasets": {
+  "beijing": {
+   "mechanism": "M1",
+   "target": "PM2.5",
+   "delay_grid_hours": [
+    1,
+    2,
+    3,
+    6,
+    12,
+    24,
+    48
+   ],
+   "role": "tuning of (a,b) for g_delay and g_rhat; evaluated like the others"
+  },
+  "senseurcity": {
+   "mechanism": "M2",
+   "target": "Ref.NO2",
+   "delay_grid_hours": [
+    1,
+    3,
+    6,
+    12,
+    24,
+    72,
+    168
+   ]
+  },
+  "quant": {
+   "mechanism": "M2",
+   "target": "reference NO2",
+   "delay_grid_hours": [
+    1,
+    3,
+    6,
+    12,
+    24,
+    72,
+    168
+   ]
+  }
+ },
+ "excluded_datasets": {
+  "airheritage": "0 of 7 nodes eligible in the frozen node lock (vendor/exclusions_P0_1.json, reference-valid co-located hours 2439 per node < 2 x 2000)",
+  "debutanizer": "licence and delay metadata not verified (q1_expansion_2026-11-25.md); not used"
+ },
+ "node_lock": {
+  "file": "vendor/exclusions_P0_1.json",
+  "sha256_lf": "8eee3cb7875b575850428812a1921415ae1cd857ce9a7ea8fdd402167fef8174",
+  "rule": "eligible == true; prepare.py asserts scoreable test hours per (node, delay) equal the lock exactly"
+ },
+ "segments": {
+  "model_fit": [
+   0.0,
+   0.4
+  ],
+  "tuning": [
+   0.4,
+   0.6
+  ],
+  "test": [
+   0.6,
+   1.0
+  ],
+  "note": "fractions of each node's valid-target hours (vendor/h31models.split_hours); online methods start at tuning start; only test hours are scored"
+ },
+ "block_hours": 168,
+ "block_offset_hours": 96,
+ "methods": {
+  "split_cp": {
+   "L1": "off",
+   "rule": "static: q = ceil((n+1)*0.9)-th smallest tuning |e|"
+  },
+  "aci_fixed": {
+   "L1": "off",
+   "rule": "Gibbs & Candes 2021 eq. (2): alpha_{t+1} = alpha_t + gamma (alpha - err_t); gamma from fixed_grid, selected per (dataset, delay) on tuning"
+  },
+  "aci_gdelay": {
+   "L1": "off",
+   "rule": "ACI with gamma = clip(a / (1 + b * D), g_min, g_max), D = delay in hours; (a,b) selected on beijing tuning"
+  },
+  "aci_grhat": {
+   "L1": "off",
+   "rule": "METHOD DELTA part 1: ACI with gamma_t = clip(a / (1 + b * D / L_hat_t), g_min, g_max), per-step change bounded to [0.99, 1.01] x gamma_{t-1}; L_hat_t online (vendor h31core.EWPersistence, half-life 720 h, arrived values only); (a,b) selected on beijing tuning"
+  },
+  "faci": {
+   "L1": "off",
+   "rule": "DtACI, arXiv 2208.08401v3 Algorithm 2 (deterministic weighted average; Algorithm 1 is the modified Gradu et al. 2020 expert scheme), gammas fixed, I = 500, sigma = 1/(2I), eta = sqrt(3/500) sqrt((log(k*500)+2)/((1-alpha)^2 alpha^2)) per p.9 (v1.0 used alpha^3: corrected); stale or interleaved variant selected per dataset on tuning"
+  },
+  "kt": {
+   "L1": "off",
+   "rule": "arXiv 2412.19318v1 Algorithm 1 run as D interleaved copies under delay D (paper has no delay; the single-copy stale form diverges, investor review B1); scale = median tuning |e|; no variant selection"
+  },
+  "upocp": {
+   "L1": "off",
+   "rule": "arXiv 2602.03168v2 Algorithm 1 run as D interleaved copies under delay D (same reason); scale = median tuning |e|; b < 0 scored as the point forecast; no variant selection"
+  },
+  "acmcp_approx": {
+   "L1": "own scorecaster",
+   "rule": "APPROXIMATION of AcMCP, arXiv 2410.13115v3 eqs. (2), (3), (11): two tails alpha/2; P state q^P <- q^P + eta_t (err - alpha/2), eta_t = 0.1 * B_t (B_t = max |e| over the W arrived residuals); I term r_t(sum(err - alpha/2)) with the tan integrator of arXiv 2307.16895 Appendix B, K_I = max |e| on model_fit residuals, C_sat = (2/pi)(ceil(log(T) delta) - 1/log(T)), delta = 0.01, T = number of stream steps; scorecaster = component (i) only (MA(h-1) h-step forecast = mean of the W arrived signed errors); component (ii) cross-horizon regression OMITTED (M2 has one delay per stream; the M1 grid is not contiguous in h); each tail clipped to [-2 B_t, 2 B_t] at issue"
+  },
+  "bc_aci_fixed": {
+   "L1": "BC",
+   "rule": "BC-ACI, arXiv 2604.13253v1 Algorithm 1 and eqs. (5), (6): EWM signed-residual bias b, lambda = 0.05, n0 = 50, dead-zone k = 0.5 x MAD(buffer); corrected window |e_i - b| and centre yhat + b; ACI step as aci_fixed (same selected gamma, not re-selected); deviations: buffer = shared W = 720 (paper default n = 200), quantile rule = shared 'higher' (1 - alpha_t) rule (paper: Q_{(n+1)(1-alpha_t)/n})"
+  },
+  "bc_aci_gdelay": {
+   "L1": "BC",
+   "rule": "BC centring + aci_gdelay step (same (a,b))"
+  },
+  "bc_aci_grhat": {
+   "L1": "BC",
+   "rule": "METHOD DELTA: BC centring + aci_grhat step (same (a,b))"
+  },
+  "bc_faci": {
+   "L1": "BC",
+   "rule": "BC centring + faci (same variant); the combination named as future work in arXiv 2604.13253 section 7"
+  }
+ },
+ "grids": {
+  "fixed_grid": [
+   0.001,
+   0.002,
+   0.005,
+   0.01,
+   0.02,
+   0.05,
+   0.1
+  ],
+  "family_a": [
+   0.005,
+   0.01,
+   0.02,
+   0.05,
+   0.1
+  ],
+  "family_b": [
+   0,
+   0.5,
+   1,
+   2,
+   4,
+   8
+  ],
+  "g_min": 0.001,
+  "g_max": 0.1,
+  "faci_gammas": [
+   0.001,
+   0.002,
+   0.004,
+   0.008,
+   0.016,
+   0.032,
+   0.064,
+   0.128
+  ],
+  "faci_interval_len": 500,
+  "bc": {
+   "lambda": 0.05,
+   "n0": 50,
+   "k_deadzone": 0.5
+  },
+  "acmcp": {
+   "eta_mult": 0.1,
+   "delta": 0.01,
+   "clip_mult": 2.0
+  }
+ },
+ "selection": {
+  "fixed_gamma": "per (dataset, delay): among fixed_grid with pooled tuning coverage within 0.90 +/- 0.02, the gamma with the lowest mean normalised tuning interval score; if none qualifies: the gamma minimising |coverage - 0.90| (logged FALLBACK)",
+  "g_pair": "on beijing tuning, separately for gdelay and grhat: among family_a x family_b with pooled coverage within 0.90 +/- 0.01 at EVERY beijing delay, the pair with the lowest mean normalised tuning interval score; if none qualifies: the pair minimising max over delays of |coverage - 0.90| (logged FALLBACK)",
+  "variant": "per dataset, faci only: stale (1 copy) or interleaved (copies = delay), lower mean normalised tuning interval score; candidates with any non-finite tuning interval score or width rank as +inf and are excluded with a logged FALLBACK; kt and upocp are always interleaved",
+  "persistence_prior": "EWPersistence initialised on the model_fit segment series x (changed from P0, which used the tuning segment: removes look-ahead inside tuning)",
+  "non_finite": "any candidate (fixed gamma, g pair, faci variant) with a non-finite tuning normIS or width is excluded and logged as FALLBACK in selections.json; if both faci variants are non-finite the run aborts"
+ },
+ "prereg_file": "PREREG_O1.txt",
+ "run_order": "env, smoke, fetch, prepare, pilot | user GO | select, matrix, selfcheck, metrics, package"
+}

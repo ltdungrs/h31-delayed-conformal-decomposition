@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/R3S+XbtIoNeiJ8dcW2+Ytr64kTo</id>
+  <title>arXiv Query: search_query=&amp;id_list=2208.08401&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-08T14:38:24Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2208.08401" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2208.08401v3</id>
+    <title>Conformal Inference for Online Prediction with Arbitrary Distribution Shifts</title>
+    <updated>2023-10-05T22:10:05Z</updated>
+    <link href="https://arxiv.org/abs/2208.08401v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.08401v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of forming prediction sets in an online setting where the distribution generating the data is allowed to vary over time. Previous approaches to this problem suffer from over-weighting historical data and thus may fail to quickly react to the underlying dynamics. Here we correct this issue and develop a novel procedure with provably small regret over all local time intervals of a given width. We achieve this by modifying the adaptive conformal inference (ACI) algorithm of Gibbs and Candès (2021) to contain an additional step in which the step-size parameter of ACI's gradient descent update is tuned over time. Crucially, this means that unlike ACI, which requires knowledge of the rate of change of the data-generating mechanism, our new procedure is adaptive to both the size and type of the distribution shift. Our methods are highly flexible and can be used in combination with any baseline predictive algorithm that produces point estimates or estimated quantiles of the target without the need for distributional assumptions. We test our techniques on two real-world datasets aimed at predicting stock market volatility and COVID-19 case counts and find that they are robust and adaptive to real-world distribution shifts.</summary>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-17T16:51:12Z</published>
+    <arxiv:comment>35 pages, 15 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.ME"/>
+    <author>
+      <name>Isaac Gibbs</name>
+    </author>
+    <author>
+      <name>Emmanuel Candès</name>
+    </author>
+  </entry>
+</feed>

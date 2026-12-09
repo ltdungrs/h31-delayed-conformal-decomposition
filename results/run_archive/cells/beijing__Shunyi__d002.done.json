@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Shunyi__d002",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 28795,
+ "n_rows": 1020,
+ "n_steps": 16643,
+ "nonfinite_rows": 0,
+ "scored_hours": 10697,
+ "seconds": 10.403965300007258,
+ "sha256": "ed45f36b7866f1f684dcc5c27c3509b30913ef9aae15524fbee11125c96a2b2a",
+ "static": {
+  "k_i": 448.17501900219526,
+  "l0": 17.70931312305187,
+  "q_split": 39.82991795297046,
+  "scale": 10.823348576656173
+ },
+ "violations": 0
+}

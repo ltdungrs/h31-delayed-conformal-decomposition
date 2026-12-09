@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Dingling__d001",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 30315,
+ "n_rows": 1020,
+ "n_steps": 17885,
+ "nonfinite_rows": 0,
+ "scored_hours": 11465,
+ "seconds": 10.560880200006068,
+ "sha256": "32f8a4e94c26724b2046fe7a9d1a3fd8d5b1a7e5745fe46059c8f692ac84d04b",
+ "static": {
+  "k_i": 303.3584700165727,
+  "l0": 22.012156799529432,
+  "q_split": 20.838308423135537,
+  "scale": 5.0013353001813385
+ },
+ "violations": 0
+}

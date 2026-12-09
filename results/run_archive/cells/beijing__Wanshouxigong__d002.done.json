@@ -1,0 +1,31 @@
+{
+ "cell": "beijing__Wanshouxigong__d002",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 30093,
+ "n_rows": 1020,
+ "n_steps": 17556,
+ "nonfinite_rows": 0,
+ "scored_hours": 11537,
+ "seconds": 9.491253299987875,
+ "sha256": "2ad2d3436055939065a7a3e382829b507fbb88482a1bdf4d4fda82a2660ea8c8",
+ "static": {
+  "k_i": 390.2647116944833,
+  "l0": 17.163909391026937,
+  "q_split": 40.64764467929791,
+  "scale": 10.87164726922218
+ },
+ "violations": 0
+}

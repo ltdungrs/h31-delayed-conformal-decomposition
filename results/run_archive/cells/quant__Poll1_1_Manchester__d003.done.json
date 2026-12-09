@@ -1,0 +1,31 @@
+{
+ "cell": "quant__Poll1_1_Manchester__d003",
+ "methods": [
+  "split_cp",
+  "aci_fixed",
+  "aci_gdelay",
+  "aci_grhat",
+  "faci",
+  "kt",
+  "upocp",
+  "acmcp_approx",
+  "bc_aci_fixed",
+  "bc_aci_gdelay",
+  "bc_aci_grhat",
+  "bc_faci"
+ ],
+ "n_fed": 8108,
+ "n_rows": 276,
+ "n_steps": 4101,
+ "nonfinite_rows": 0,
+ "scored_hours": 3662,
+ "seconds": 2.7028868999914266,
+ "sha256": "f604eb5cdbc783c4e5306476584b07c68aecaa099b958d1921b29a73c1dad474",
+ "static": {
+  "k_i": 17.642983395828672,
+  "l0": 7.183420808763384,
+  "q_split": 5.52825767039234,
+  "scale": 3.5481498813907013
+ },
+ "violations": 0
+}
